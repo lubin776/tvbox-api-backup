@@ -1,10 +1,10 @@
 {
-  "spider": "https://nos.netease.com/vcloud-statistic/nrtc/8273a7a3-e148-4d4c-ac7a-e3dbd5f020f9.png;md5;f33fe0621341289e1491f2ae55b4423b",
+  "spider": "https://nos.netease.com/vcloud-statistic/nrtc/afff07ba-f997-427e-a4af-f4ccad891f78.png;md5;ae34b27a6f05ce1dbc413f1615ab1960",
   "logo": "https://file.icve.com.cn/file_doc/945/35/EC508FBD046D33EC4832BB76B63B6C94.gif",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
   "sites": [
     {
-      "name": "🔥┃豆瓣┃主线：http://嗷呜.cc/tv",
+      "name": "🔥┃豆瓣┃推荐",
       "key": "Douban",
       "type": 3,
       "api": "csp_DoubanAmns",
@@ -12,7 +12,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/Douban"
+      "ext": "http://www.英格里希嗷呜.top/Douban"
     },
     {
       "name": "更新日期:【侏罗纪】",
@@ -22,7 +22,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/Y360"
+      "ext": "http://www.英格里希嗷呜.top/Y360"
     },
     {
       "name": "⚙️┃配置┃中心",
@@ -34,7 +34,7 @@
       "changeable": 0
     },
     {
-      "name": "📂┃资源┃中心",
+      "name": "📂️┃资源┃中心",
       "key": "MyAll",
       "type": 3,
       "api": "csp_MyAllAmns",
@@ -51,7 +51,7 @@
       "quickSearch": 1,
       "changeable": 0,
       "genre": "shortdrama",
-      "ext": "https://9763.kstore.vip/Hgdh"
+      "ext": "http://www.英格里希嗷呜.top/Hgdh"
     },
     {
       "name": "🔥┃经典┃推荐",
@@ -61,7 +61,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
-      "ext": "https://9763.kstore.vip/Xxxg"
+      "ext": "http://www.英格里希嗷呜.top/Xxxg"
     },
     {
       "name": "🔥┃下饭┃推荐",
@@ -80,7 +80,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/woWogg"
+      "ext": "http://www.英格里希嗷呜.top/woWogg"
     },
     {
       "name": "🌟┃木偶┃4 K",
@@ -90,7 +90,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/moWobg"
+      "ext": "http://www.英格里希嗷呜.top/moWobg"
     },
     {
       "name": "🚀┃韩剧┃秒播",
@@ -109,7 +109,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/Guazi"
+      "ext": "http://www.英格里希嗷呜.top/Guazi"
     },
     {
       "name": "🚀┃金牌┃秒播",
@@ -128,7 +128,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/NewGrV2"
+      "ext": "http://www.英格里希嗷呜.top/NewGrV2"
     },
     {
       "name": "📦┃师兄┃APP",
@@ -138,7 +138,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/AppV7Dsx"
+      "ext": "http://www.英格里希嗷呜.top/AppV7Dsx"
     },
     {
       "name": "📦┃浮舟┃APP",
@@ -148,7 +148,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/AppV7Fz"
+      "ext": "http://www.英格里希嗷呜.top/AppV7Fz"
     },
     {
       "name": "📦┃星野┃APP",
@@ -158,7 +158,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/AppV7Xy"
+      "ext": "http://www.英格里希嗷呜.top/AppV7Xy"
     },
     {
       "name": "📦┃织锦┃APP",
@@ -168,7 +168,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/AppV7Zjdr"
+      "ext": "http://www.英格里希嗷呜.top/AppV7Zjdr"
     },
     {
       "name": "📦┃玄珠┃APP",
@@ -178,7 +178,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/AppV7Xyz"
+      "ext": "http://www.英格里希嗷呜.top/AppV7Xyz"
     },
     {
       "name": "📦┃衔梦┃APP",
@@ -188,7 +188,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/AppV7Xnm"
+      "ext": "http://www.英格里希嗷呜.top/AppV7Xnm"
     },
     {
       "name": "📦┃鸣泉┃APP",
@@ -198,7 +198,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/AppV7Mtq"
+      "ext": "http://www.英格里希嗷呜.top/AppV7Mtq"
     },
     {
       "name": "📦┃琳琅┃APP",
@@ -208,7 +208,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/AppV7Llq"
+      "ext": "http://www.英格里希嗷呜.top/AppV7Llq"
     },
     {
       "name": "📦┃衔石┃APP",
@@ -218,7 +218,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/AppV7Xsz"
+      "ext": "http://www.英格里希嗷呜.top/AppV7Xsz"
     },
     {
       "name": "📦┃星海┃APP",
@@ -228,7 +228,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/AppV7Xhr"
+      "ext": "http://www.英格里希嗷呜.top/AppV7Xhr"
     },
     {
       "name": "💎┃花卷┃4 K",
@@ -238,7 +238,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/PanHj"
+      "ext": "http://www.英格里希嗷呜.top/PanHj"
     },
     {
       "name": "💎┃多多┃4 K",
@@ -248,7 +248,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/ddWobg"
+      "ext": "http://www.英格里希嗷呜.top/ddWobg"
     },
     {
       "name": "💎┃虎斑┃4 K",
@@ -258,7 +258,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/hbWobg"
+      "ext": "http://www.英格里希嗷呜.top/hbWobg"
     },
     {
       "name": "💎┃蜡笔┃4 K",
@@ -268,7 +268,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/lbWobg"
+      "ext": "http://www.英格里希嗷呜.top/lbWobg"
     },
     {
       "name": "💎️┃闪电┃4 K",
@@ -278,7 +278,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/sdWobg"
+      "ext": "http://www.英格里希嗷呜.top/sdWobg"
     },
     {
       "name": "💎┃Sed┃4 K",
@@ -288,7 +288,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/SeedHub"
+      "ext": "http://www.英格里希嗷呜.top/SeedHub"
     },
     {
       "name": "💎┃观影┃4 K",
@@ -307,7 +307,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/Qiwei"
+      "ext": "http://www.英格里希嗷呜.top/Qiwei"
     },
     {
       "name": "💎┃原盘┃4 K",
@@ -317,7 +317,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/Zhinan"
+      "ext": "http://www.英格里希嗷呜.top/Zhinan"
     },
     {
       "name": "💎┃逸动┃4 K",
@@ -408,7 +408,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/Czzy"
+      "ext": "http://www.英格里希嗷呜.top/Czzy"
     },
     {
       "name": "🛸┃LBV┃蓝光",
@@ -418,7 +418,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/Libvio"
+      "ext": "http://www.英格里希嗷呜.top/Libvio"
     },
     {
       "name": "📽️┃嗷嗚┃短剧",
@@ -428,7 +428,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
-      "ext": "https://9763.kstore.vip/DjHggg",
+      "ext": "http://www.英格里希嗷呜.top/DjHggg",
       "genre": "shortdrama"
     },
     {
@@ -499,7 +499,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/Juzhi"
+      "ext": "http://www.英格里希嗷呜.top/Juzhi"
     },
     {
       "name": "🔆┃热播┃快速",
@@ -509,7 +509,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/Rbys"
+      "ext": "http://www.英格里希嗷呜.top/Rbys"
     },
     {
       "name": "🔆┃杜北┃快速",
@@ -519,7 +519,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/Dubk"
+      "ext": "http://www.英格里希嗷呜.top/Dubk"
     },
     {
       "name": "🔆┃荐片┃快速",
@@ -529,7 +529,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/JPian"
+      "ext": "http://www.英格里希嗷呜.top/JPian"
     },
     {
       "name": "🔆┃爱看┃采集",
@@ -610,7 +610,7 @@
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/GuaziLive"
+      "ext": "http://www.英格里希嗷呜.top/GuaziLive"
     },
     {
       "name": "🏆┃飞球┃体育",
@@ -629,7 +629,7 @@
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1,
-      "ext": "https://9763.kstore.vip/BbkqLive"
+      "ext": "http://www.英格里希嗷呜.top/BbkqLive"
     },
     {
       "name": "🏆┃咖啡┃体育",
