@@ -409,12 +409,6 @@
       "source": "心魔"
     },
     {
-      "name": "develop2021线",
-      "url": "https://ztha.top/TVBox/lib/interface.txt",
-      "ua": "",
-      "source": "挺好"
-    },
-    {
       "name": "Kimentanm3线",
       "url": "https://ztha.top/TVBox/lib/iptv.m3u",
       "ua": "",
@@ -433,18 +427,6 @@
       "source": "挺好"
     },
     {
-      "name": "范明明（需开启V6网络）1线",
-      "url": "https://ztha.top/TVBox/lib/3d75a78a0fc7ede372c03598d6d10367.m3u",
-      "ua": "",
-      "source": "挺好"
-    },
-    {
-      "name": "世界杯",
-      "url": "https://ztha.top/TVBox/lib/fwc.m3u",
-      "ua": "",
-      "source": "挺好"
-    },
-    {
       "name": "虎牙一起看2线",
       "url": "https://ztha.top/TVBox/lib/huyayqk.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
@@ -453,12 +435,6 @@
     {
       "name": "斗鱼一起看2线",
       "url": "https://ztha.top/TVBox/lib/douyuyqk.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "source": "挺好"
-    },
-    {
-      "name": "B站直播2线",
-      "url": "https://ztha.top/TVBox/lib/bililive.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "source": "挺好"
     },
@@ -632,7 +608,7 @@
     },
     {
       "name": "🍿咪咕TV直播",
-      "url": "https://eastscreen.tv/iptvlist.php?token=N1pcBwAGHwkCAx8OTFhABgEFAA",
+      "url": "http://8.137.121.66:20241",
       "ua": "",
       "source": "裤佬线路"
     },
