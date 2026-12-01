@@ -604,125 +604,6 @@
       }
     },
     {
-      "key": "布卡",
-      "name": "🧿布卡｜影视",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "jar": "https://wp.kayyw.com/f/bobgtv/%E5%B0%B1%E5%87%A0%E4%B8%AA.jar",
-      "ext": {
-        "副标题": "https://17264.kstore.space/保护正版，人人有责",
-        "请求头": "https://17264.kstore.space/User-Agent$MOBILE_UA",
-        "编码": "https://17264.kstore.space/UTF-8",
-        "分类url": "https://m.ycblcw.com/"
-      }
-    },
-    {
-      "key": "旺旺",
-      "name": "🧿旺旺｜影视",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "jar": "https://wp.kayyw.com/f/bobgtv/%E5%B0%B1%E5%87%A0%E4%B8%AA.jar",
-      "ext": {
-        "副标题": "https://17264.kstore.space/保护正版，人人有责",
-        "请求头": "https://17264.kstore.space/User-Agent$MOBILE_UA",
-        "编码": "https://17264.kstore.space/UTF-8",
-        "分类url": "https://vip.wwgz.cn:5200/"
-      }
-    },
-    {
-      "key": "枫叶电影1",
-      "name": "枫叶电影",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "jar": "https://wp.kayyw.com/f/bobgtv/%E5%B0%B1%E5%87%A0%E4%B8%AA.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "ext": {
-        "分类url": "https://www.guan-feng.com/"
-      }
-    },
-    {
-      "key": "枫叶电影",
-      "name": "枫叶电影",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "jar": "https://wp.kayyw.com/f/bobgtv/%E5%B0%B1%E5%87%A0%E4%B8%AA.jar",
-      "ext": {
-        "副标题": "https://17264.kstore.space/保护正版，人人有责",
-        "请求头": "https://17264.kstore.space/User-Agent$MOBILE_UA",
-        "编码": "https://17264.kstore.space/UTF-8",
-        "主页url": "https://www.cd-zj.com/label/qq.html",
-        "分类url": "https://www.cd-zj.com/cupfox-list/{cateId}-{area}--{class}-----{catePg}---{year}.html",
-        "分类": "https://17264.kstore.space/腾讯$5#电视剧$2#电影$1#动漫$4#综艺$3"
-      }
-    },
-    {
-      "key": "鹊桥",
-      "name": "鹊桥｜影视 ",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "jar": "https://wp.kayyw.com/f/bobgtv/%E5%B0%B1%E5%87%A0%E4%B8%AA.jar",
-      "ext": {
-        "副标题": "https://17264.kstore.space/保护正版，人人有责",
-        "请求头": "https://17264.kstore.space/User-Agent$MOBILE_UA",
-        "编码": "https://17264.kstore.space/UTF-8",
-        "分类url": "http://114bate.com/hdshow/{cateId}-{area}-{by}-{class}-{lang}----{catePg}---{year}.html",
-        "分类": "https://17264.kstore.space/电影$1#电视剧$2#综艺$3#动漫$4#短剧$5#日韩$6"
-      }
-    },
-    {
-      "key": "歪比",
-      "name": "歪比巴卜",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "jar": "https://wp.kayyw.com/f/bobgtv/%E5%B0%B1%E5%87%A0%E4%B8%AA.jar",
-      "ext": {
-        "副标题": "https://17264.kstore.space/保护正版，人人有责",
-        "请求头": "https://17264.kstore.space/User-Agent$MOBILE_UA",
-        "编码": "https://17264.kstore.space/UTF-8",
-        "分类url": "https://www.wbbb1.com/",
-        "分类": "https://17264.kstore.space/电影$1#电视剧$2#动漫$3#综艺$4"
-      }
-    },
-    {
-      "key": "kk动漫",
-      "name": "KKK┃动漫",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "jar": "https://wp.kayyw.com/f/bobgtv/%E5%B0%B1%E5%87%A0%E4%B8%AA.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "请求头": "https://17264.kstore.space/User-Agent$MOBILE_UA",
-        "编码": "https://17264.kstore.space/UTF-8",
-        "主页url": "https://cn.agekkkk.com/",
-        "线路标题": "https://17264.kstore.space/动漫",
-        "跳转播放链接": "https://17264.kstore.space/urlDecode(var player_*\"url\":\"&&\")",
-        "简介": "https://17264.kstore.space/style=\"display: none;\">&&</span>",
-        "分类url": "https://cn.agekkkk.com/type/{cateId}-{catePg}.html",
-        "分类": "https://17264.kstore.space/日韩漫$1#国产漫$2#动态漫$5#特摄片$4#欧美漫$3"
-      }
-    },
-    {
-      "key": "电影先生1",
-      "name": "❤️|电影┃先生",
-      "type": 3,
-      "api": "csp_XBPQ",
-      "jar": "https://wp.kayyw.com/f/bobgtv/%E5%B0%B1%E5%87%A0%E4%B8%AA.jar",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "请求头": "https://17264.kstore.space/User-Agent$MOBILE_UA",
-        "编码": "https://17264.kstore.space/UTF-8",
-        "主页url": "https://silidm.com/",
-        "线路标题": "https://17264.kstore.space/保护正版，人人有责",
-        "分类url": "https://silidm.com/show/{cateId}-{area}-{by}-{class}-{lang}-{letter}---{catePg}---{year}.html",
-        "分类": "https://17264.kstore.space/电影$dianying#剧集$juji#动漫$dongman#综艺$zongyi"
-      }
-    },
-    {
       "key": "js_亲子",
       "name": "👨‍👨‍👧亲子教育",
       "type": 3,
@@ -910,19 +791,6 @@
       "api": "https://mpimg.cn/down.php/64822fa89d2b95024b3d621b379dc166.py"
     },
     {
-      "key": "mifun",
-      "name": "🐸mifun｜APP",
-      "jar": "https://wp.kayyw.com/f/Odakcd/vox.jar",
-      "type": 3,
-      "searchable": 1,
-      "changeable": 1,
-      "api": "csp_AppGet",
-      "ext": {
-        "host": "https://miget-1313189639.cos.ap-guangzhou.myqcloud.com/mifun.txt",
-        "datakey": "https://17264.kstore.space/GETMIFUNGEIMIFUN"
-      }
-    },
-    {
       "key": "星辰影院",
       "name": "🪐星辰",
       "type": 3,
@@ -950,29 +818,6 @@
       "type": 3,
       "api": "https://pan.szfx.top/down.php/540e0c721a30390c4f5d2d77b8286905.py",
       "ext": "http://43.248.117.123:4680"
-    },
-    {
-      "key": "肥猫的",
-      "name": "🥇️金牌┃影视",
-      "type": 3,
-      "jar": "https://wp.kayyw.com/f/EQ4Mu0/mao.jar",
-      "api": "csp_Jpys"
-    },
-    {
-      "key": "csp_SaoHuo",
-      "name": "红红火火",
-      "type": 3,
-      "jar": "https://wp.kayyw.com/f/EQ4Mu0/mao.jar",
-      "api": "csp_SaoHuo",
-      "playerType": 2,
-      "ext": "https://shdy5.us"
-    },
-    {
-      "key": "csp_SP360",
-      "name": "📺┃360┃官源",
-      "type": 3,
-      "jar": "https://wp.kayyw.com/f/EQ4Mu0/mao.jar",
-      "api": "csp_SP360"
     },
     {
       "key": "360",

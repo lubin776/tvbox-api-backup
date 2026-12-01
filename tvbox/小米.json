@@ -1,5 +1,5 @@
 {
-  "spider": "https://zl.wpscdn.cn/2026/11/27/space_img/d5aba25f-7e63-4771-84c6-61e6c19db0b7.png;md5;97a855a3c8afa87b82a0fac5bdf26ba2",
+  "spider": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df",
   "logo": "https://i.guancha.cn/bbs/2026/10/31/20261031121318i8530aef7.jpg",
   "wallpaper": "https://www.yumus.cn/api/?brand=360&type=0",
   "lives": [
@@ -168,24 +168,6 @@
       }
     },
     {
-      "key": "tvb_yunbo",
-      "name": "🌐云播┃影视",
-      "type": 3,
-      "api": "csp_HiApp",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "api_base": "http://app.tuxianimg.com/api/vod/",
-        "aes_key": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/MickwrKuMickwrKu",
-        "aes_iv": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/MickwrKuMickwrKu",
-        "platform": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/android",
-        "referer": "http://app.tuxianimg.com/",
-        "danmu": true,
-        "danmu_api": "https://dm.211.li/nonay"
-      }
-    },
-    {
       "key": "AppRJ",
       "name": "⚡秒播┃影视",
       "type": 3,
@@ -227,13 +209,22 @@
       }
     },
     {
-      "key": "dyx",
-      "name": "🦸影侠┃影视",
+      "key": "Mahua",
+      "name": "🍡麻花┃1080P",
       "type": 3,
-      "api": "csp_DianYingXia",
+      "api": "csp_Mahua",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
+    },
+    {
+      "key": "YunYun",
+      "name": "💠云韵┃1080P",
+      "type": 3,
+      "api": "csp_YunYun",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "dongpian",
