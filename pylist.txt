@@ -102,7 +102,7 @@ bilibili|B站｜星源|type: 3|api: https://11405.kstore.space/xiaye/js/哔哩�
 bl|❤小哩｜4K测试|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/bl.py
 妙看|🌀妙看｜1920|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/4kvms.py
 多多|🌀多多｜1920|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/dd.py
-红果短剧|红果 • 短剧|type: 3|api: https://oss-v1.wangmeipo.cn/236/红果短剧.py
+红果短剧|🎬红果｜短剧|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/hgdj.py
 爱听音乐|📻爱听｜音乐|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/爱听音乐.py
 咕噜1080p.py|咕噜1080|type: 3|api: http://150.158.52.248/tgyg/py/咕噜1080p.py
 九合一版|九合一版.py|type: 3|api: http://150.158.52.248/tgyg/py/九合一版.py

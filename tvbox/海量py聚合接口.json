@@ -896,9 +896,9 @@
     },
     {
       "key": "红果短剧",
-      "name": "红果 • 短剧",
+      "name": "🎬红果｜短剧",
       "type": 3,
-      "api": "https://oss-v1.wangmeipo.cn/236/红果短剧.py",
+      "api": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/hgdj.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
