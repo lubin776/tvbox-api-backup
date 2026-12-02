@@ -1,5 +1,5 @@
 {
-  "spider": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/915/884/699/Z8v2aWjS.jpg;md5;9377c1f0bde381749bbfcad88e16c1df",
+  "spider": "https://qn.fqcdn.cn/666666666666666666666666/20261202163146565643-vip.png;md5;937e99a2f8e58d94dd5302fc2fbe7f83",
   "logo": "https://i.guancha.cn/bbs/2026/10/31/20261031121318i8530aef7.jpg",
   "wallpaper": "https://www.yumus.cn/api/?brand=360&type=0",
   "lives": [
@@ -49,7 +49,7 @@
       "ext": {
         "site_urls": [
           "https://www.hjzhencai.top",
-          "https://www.huanjuanwp.shop",
+          "https://www.panhuajuan.cc",
           "https://www.aihuajuan.top"
         ],
         "danmu": true,
@@ -209,6 +209,17 @@
       }
     },
     {
+      "key": "Mhdy",
+      "name": "🎬猎手┃影视",
+      "type": 3,
+      "api": "csp_Mhdy",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "timeout": 20,
+      "ext": ""
+    },
+    {
       "key": "Mahua",
       "name": "🍡麻花┃1080P",
       "type": 3,
@@ -287,6 +298,32 @@
         "sk": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
         "client": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
         "sign": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/ddtvf65f3a83d6d9ad6f",
+        "danmu": true,
+        "danmu_api": "https://dm.211.li/nonay"
+      }
+    },
+    {
+      "key": "hanju",
+      "name": "🇰🇷韩剧┃影视",
+      "type": 3,
+      "api": "csp_HanJuTV",
+      "searchable": 1,
+      "quickSearch": 1,
+      "timeout": 12,
+      "ext": {
+        "url": "https://hxqapi.hiyun.tv"
+      }
+    },
+    {
+      "key": "JpysWorld",
+      "name": "🥇金牌┃1080P",
+      "type": 3,
+      "api": "csp_Jpys",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "site": "https://yvyeigh.com",
         "danmu": true,
         "danmu_api": "https://dm.211.li/nonay"
       }
