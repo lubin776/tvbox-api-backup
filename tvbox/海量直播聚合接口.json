@@ -452,8 +452,14 @@
     },
     {
       "name": "线路1",
-      "url": "http://www.52top.com.cn:678/downloads/migu.txt",
-      "ua": "okhttp/3",
+      "url": "https://7337.kstore.vip/xw/lib/综合直播.txt",
+      "ua": "bingcha/1.1 (mianfeifenxiang)",
+      "source": "星微Vip"
+    },
+    {
+      "name": "线路2",
+      "url": "https://7337.kstore.vip/xw/lib/Yoursmile.txt",
+      "ua": "okhttp/3.15",
       "source": "星微Vip"
     },
     {
@@ -464,8 +470,8 @@
     },
     {
       "name": "线路5",
-      "url": "http://iptv.4666888.xyz/FYTV.m3u",
-      "ua": "okhttp/3",
+      "url": "https://7337.kstore.vip/xw/lib/平台直播.txt",
+      "ua": "",
       "source": "星微Vip"
     },
     {

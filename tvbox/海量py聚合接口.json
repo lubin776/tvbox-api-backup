@@ -1262,6 +1262,33 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "py_金牌",
+      "name": "☀金牌🔹备用",
+      "type": 3,
+      "api": "https://7337.kstore.vip/xw/py/金牌影视.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_瓜子",
+      "name": "☀瓜子🔹影院",
+      "type": 3,
+      "api": "https://7337.kstore.vip/xw/py/瓜娃子.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "py_瓜瓜子",
+      "name": "☀呱子🔹备用",
+      "type": 3,
+      "api": "https://7337.kstore.vip/xw/py/瓜子.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "parses": [
