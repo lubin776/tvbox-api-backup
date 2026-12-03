@@ -26,6 +26,10 @@
         "url": "http://x.qiqiv.cn/d/666/南风.zip",
         "icon": "http://bd.qiqiv.cn/南风.jpg",
         "version": "2026.06.10"
+      },
+      {
+        "name": "配置说明",
+        "icon": "http://bd.qiqiv.cn/说明.jpg"
       }
     ]
   },
@@ -37,8 +41,8 @@
         "icon": "http://bd.qiqiv.cn/论坛.jpg"
       },
       {
-        "name": "配置说明",
-        "icon": "http://bd.qiqiv.cn/说明.jpg"
+        "name": "流量卡免费申请",
+        "icon": "http://a.qiqiv.cn/img/ka.jpg"
       }
     ]
   }
