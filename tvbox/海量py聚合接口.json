@@ -590,9 +590,9 @@
     },
     {
       "key": "剧下饭",
-      "name": "♨️下饭｜4K线路",
+      "name": "剧下饭",
       "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/jxf.py",
+      "api": "https://mpimg.cn/down.php/ca87da089f336f8e507562ecfe213e25.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -869,7 +869,7 @@
     },
     {
       "key": "bl",
-      "name": "❤小哩｜4K测试",
+      "name": "♨️小哩｜4K测试",
       "type": 3,
       "api": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/bl.py",
       "searchable": 1,
@@ -1286,6 +1286,33 @@
       "name": "☀呱子🔹备用",
       "type": 3,
       "api": "https://7337.kstore.vip/xw/py/瓜子.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "影视iy",
+      "name": "影视iy",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/a9b8ced9c81a230f4239c7c6f4e4d3d3.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "库克",
+      "name": "库克",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/0c3d47e0fc18c4f792605869b341f64a.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "河豚",
+      "name": "河豚",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/557ba3026165030a445ab170c81c6d1f.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
