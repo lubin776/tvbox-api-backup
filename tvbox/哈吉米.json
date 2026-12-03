@@ -3,39 +3,9 @@
   "logo": "https://fanqienovel.com/page/7621843563495558206",
   "lives": [
     {
-      "name": "没4K",
-      "type": 0,
-      "url": "https://mpimg.cn/text.php?hash=7265d70b6834cefbddb61bcc2d9c99db",
-      "timeout": 10
-    },
-    {
-      "name": "夜空",
-      "type": 0,
-      "url": "https://pan.szfx.top/down.php/4f5dad27633e1293d7ef2317ee9c801e.txt",
-      "timeout": 10
-    },
-    {
-      "name": "夜空1",
-      "type": 0,
-      "url": "https://pan.vron.cn/down.php/aa846bceb7a1b4adb0385b1f61b192e8.txt",
-      "timeout": 10
-    },
-    {
       "name": "经典电视剧",
       "type": 0,
       "url": "https://wp.kayyw.com/f/XOpgIZ/%E7%BB%8F%E5%85%B8%E7%94%B5%E8%A7%86%E5%89%A7.txt",
-      "timeout": 10
-    },
-    {
-      "name": "很少",
-      "type": 0,
-      "url": "https://mpimg.cn/down.php/fa04b02ffac54ac877f5250d3d70e494.txt",
-      "timeout": 10
-    },
-    {
-      "name": "划了",
-      "type": 0,
-      "url": "https://pan.szfx.top/down.php/dcb0cc6a6935b5e62b2659eba6718471.txt",
       "timeout": 10
     },
     {
@@ -48,12 +18,6 @@
       "name": "应该能看",
       "type": 0,
       "url": "https://gh-proxy.org/raw.githubusercontent.com/vinkerq/iptv-api/refs/heads/master/iptv.txt",
-      "timeout": 10
-    },
-    {
-      "name": "全球",
-      "type": 0,
-      "url": "http://xingioe.top/down.php/82d0754d79de3be03e9b63e4d2d96818.jpg",
       "timeout": 10
     },
     {
@@ -126,6 +90,12 @@
       }
     },
     {
+      "key": "影视iy",
+      "name": "影视iy",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/a9b8ced9c81a230f4239c7c6f4e4d3d3.py"
+    },
+    {
       "key": "小鹿",
       "name": "小鹿",
       "type": 3,
@@ -142,6 +112,18 @@
       "key": "大师兄",
       "type": 3,
       "api": "https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py"
+    },
+    {
+      "key": "库克",
+      "name": "库克",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/0c3d47e0fc18c4f792605869b341f64a.py"
+    },
+    {
+      "key": "河豚",
+      "name": "河豚",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/557ba3026165030a445ab170c81c6d1f.py"
     },
     {
       "key": "秒看",
