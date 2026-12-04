@@ -1,5 +1,5 @@
 {
-  "spider": "https://nos.netease.com/vcloud-statistic/nrtc/18d5d81c-476f-40ad-8f2d-408375d5edd6.png;md5;d3ad3d3b1201404e70f7a6617d7e5f6b",
+  "spider": "https://nos.netease.com/vcloud-statistic/nrtc/88d66077-6094-417f-9ed5-0d838d489389.png;md5;3e4d620625267af60d6c19f03c953a74",
   "logo": "https://file.icve.com.cn/file_doc/945/35/EC508FBD046D33EC4832BB76B63B6C94.gif",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
   "sites": [
@@ -103,14 +103,13 @@
       "ext": "https://9763.kstore.vip/Juzhi"
     },
     {
-      "name": "🍿┃雪梨┃4 K",
-      "key": "AppPtbXpguo",
+      "name": "🍿┃梦栖┃4 K",
+      "key": "AppMq",
       "type": 3,
-      "api": "csp_AppPtbAmns",
+      "api": "csp_AppMqAmns",
       "searchable": 1,
       "quickSearch": 1,
-      "changeable": 1,
-      "ext": "https://9763.kstore.vip/Xpguo"
+      "changeable": 1
     },
     {
       "name": "📦┃师兄┃APP",
@@ -510,6 +509,16 @@
       "quickSearch": 1,
       "changeable": 1,
       "genre": "shortdrama"
+    },
+    {
+      "name": "🔆┃雪梨┃快速",
+      "key": "AppPtbXpguo",
+      "type": 3,
+      "api": "csp_AppPtbAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "ext": "https://9763.kstore.vip/Xpguo"
     },
     {
       "name": "🔆┃热播┃快速",
