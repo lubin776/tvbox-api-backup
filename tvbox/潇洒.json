@@ -1,5 +1,5 @@
 {
-  "spider": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261204/5EOB/0X0/12041257.png;md5;251011b6457462fd9b709bbb6d143140",
+  "spider": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261205/R4Zy/0X0/12051113.png;md5;1e968489b9ec3fe32f68dcabf95581bb",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
   "sites": [
@@ -142,8 +142,7 @@
         "apk_length": "59954699",
         "platform": "",
         "platform_version": "https://9877.kstore.space/TP1A.220624.014",
-        "user_agent": "https://9877.kstore.space/Dart/3.11 (dart:io)",
-        "private_key": "https://9877.kstore.space/MIICdgIBADANBgkqhkiG9w0BAQEFAASCAmAwggJcAgEAAoGBAO9omsi+ys7fmBH3w1d0DfvRAQlj0wLB1BI3Xsb9WSiu4lEc1Me+XubnzTxaQPCBbnuZURerRrO981n9GhsQkDcWmtW+X1mpCllOWt8bbnWwKPsHqemRFxncDWE/d0nA9yrZn6nLVy/J7DJ3cVJlIs9bNLArqEiR8KVrAf1PNSLXAgMBAAECgYBGPn3z2q8s5cP7uaOSHFYiBZ/1PlniXDa6JY7ked9YJX/35qqz9LJps6evRpf5OTDOiRyXAkUbZedqBu5K9KArSGVyxp/Vym4b0siEVeM8qq9Gbf74lHPH+L+X/NmXemydwZHR1lU9PiLJVMsh8o6aAazkB8ijZcsNMyYZUSH36QJBAPvHq511Uz45lx5BtVSZClcUnqPRFSmNnRdjATikDzFTObemnGJU3eL/7VIPWtjEj9LvGP/WyX6gyo1zKc8BRtUCQQDza9oFnSmMHPkvrll/zMxcy3FeOTW0hctBhdIMbBmjJJyhlfTmBOvxwm8I91F05ydkSZ1yLuLhAjLxbjqs2fD7AkB/KOHQvW+UTqu22ULGfiCNyFkyrSc9/EqphBQa0ijmJX1R9nCm7Ou/eLgYKK8eKW/l/WGn3IeZT4XdGJu185QdAkBthqmivQRktuSoP5qlllCdsCxiaPtxLoI2CTBpxnoCngab7g0zMiO3s/Sh5CYSo69lwHnHVrFe7M5fM2nTPHzhAkEAiJETUvYFwCVKNGTYMzUg7v3QblqYXB+IhzcU37sHZOn6a46V5eJDadavIvuEmoxJHWTybi+1ZkN7LeUUg4ylCw=="
+        "user_agent": "https://9877.kstore.space/Dart/3.11 (dart:io)"
       }
     },
     {
@@ -191,7 +190,7 @@
         "host": "",
         "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
         "version": "https://9877.kstore.space/3.0.0.7",
-        "decrypt": "0"
+        "decrypt": "1"
       }
     },
     {
@@ -251,7 +250,7 @@
         "host": "",
         "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
         "version": "https://9877.kstore.space/1.0.0.3",
-        "decrypt": "0"
+        "decrypt": "1"
       }
     },
     {
@@ -282,19 +281,6 @@
         "dataIv": "https://9877.kstore.space/oW5UxZ5kWVr1DI69",
         "init": "https://9877.kstore.space/initV122",
         "ua": "https://9877.kstore.space/okhttp/3.10.0"
-      }
-    },
-    {
-      "key": "王子",
-      "name": "王子 • APP",
-      "type": 3,
-      "api": "csp_AppGet",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": {
-        "url": "https://app.95112475.xyz",
-        "dataKey": "https://9877.kstore.space/5a9w6x58dsq6z3a6",
-        "dataIv": "https://9877.kstore.space/5a9w6x58dsq6z3a6"
       }
     },
     {

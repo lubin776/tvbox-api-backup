@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261205_070600
+TVBox 接口抓取报告  20261206_063949
 ==============================================================
 
 [裤佬线路] okhttp/3.15
@@ -302,7 +302,7 @@ TVBox 接口抓取报告  20261205_070600
   成功URL: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/天神IY.png
 
 [星微Vip] okhttp/3.15
-  状态: TEXT
+  状态: JSON
   文件: tvbox/星微Vip.json
   成功URL: https://7337.kstore.vip/xw/测试勿传
 
