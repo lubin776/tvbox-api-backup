@@ -90,6 +90,12 @@
       }
     },
     {
+      "key": "看客",
+      "name": "看客",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/5791f643190c0b70cea7eb7845256738.py"
+    },
+    {
       "key": "影视iy",
       "name": "影视iy",
       "type": 3,
@@ -114,10 +120,22 @@
       "api": "https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py"
     },
     {
+      "name": "爱影视",
+      "key": "爱影视",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/efe726ad69c79898714773fc6ab499af.py"
+    },
+    {
       "key": "库克",
       "name": "库克",
       "type": 3,
       "api": "https://pan.szfx.top/down.php/0c3d47e0fc18c4f792605869b341f64a.py"
+    },
+    {
+      "name": "咖咖",
+      "key": "咖咖",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/481d3eb6170b5e29e6c76306a744874a.py"
     },
     {
       "key": "河豚",
@@ -173,6 +191,12 @@
       "name": "移动",
       "type": 3,
       "api": "https://meow.668yun.top/api/s/OWI0MAGzodWnJqBlFEC9C1nJ2g1MmOr9/移动4k.py"
+    },
+    {
+      "key": "小影",
+      "name": "小影",
+      "type": 3,
+      "api": "https://meow.668yun.top/api/s/2lGDZxxFqkZsYd8Go7pIZO0FMnZgtU4L/小影.py"
     },
     {
       "key": "影",

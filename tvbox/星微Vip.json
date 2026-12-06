@@ -151,7 +151,7 @@
     },
     {
       "key": "文采",
-      "name": "文采┃秒播",
+      "name": "☀文采┃秒播",
       "type": 3,
       "api": "csp_JpysGuard",
       "jar": "https://raw.giteeusercontent.com/twvip/jarR/raw/master/cns.jar",
@@ -159,6 +159,17 @@
       "searchable": 1,
       "changeable": 1,
       "quickSearch": 1
+    },
+    {
+      "key": "爪子",
+      "name": "☀爪子🔹秒播",
+      "type": 3,
+      "api": "https://7337.kstore.vip/xw/py/爪子.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "playerType": 2
     },
     {
       "key": "天堂",
@@ -237,7 +248,7 @@
     },
     {
       "key": "糯米",
-      "name": "糯米┃多线",
+      "name": "☀糯米┃多线",
       "type": 3,
       "api": "csp_NmyswvGuard",
       "jar": "https://raw.giteeusercontent.com/twvip/jarR/raw/master/cns.jar",
@@ -690,6 +701,19 @@
       "jar": "https://7337.kstore.vip/xw/lib/jp.png",
       "api": "https://7337.kstore.vip/xw/js/drpy2.min.js",
       "ext": "https://7337.kstore.vip/xw/js/酷酷.js"
+    },
+    {
+      "key": "UC",
+      "name": "💿优汐🔹搜4k",
+      "type": 3,
+      "api": "csp_UuSsGuard",
+      "jar": "https://raw.giteeusercontent.com/twvip/jarR/raw/master/cns.jar",
+      "searchable": 1,
+      "changeable": 0,
+      "quickSearch": 1,
+      "ext": {
+        "Cloud-drive": "https://7337.kstore.vip/xw/tvfan/Cloud-drive.txt"
+      }
     },
     {
       "key": "玩偶",

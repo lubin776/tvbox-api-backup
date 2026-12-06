@@ -1,5 +1,5 @@
 {
-  "spider": "https://qn.fqcdn.cn/666666666666666666666666/20261202163146565643-vip.png;md5;937e99a2f8e58d94dd5302fc2fbe7f83",
+  "spider": "https://everywhere-cloud.oss-cn-shanghai.aliyuncs.com/chat/664/358/465/B6GLYwBm.png;md5;1f8fd0bc12f3ee5737310113da823d8d",
   "logo": "https://i.guancha.cn/bbs/2026/10/31/20261031121318i8530aef7.jpg",
   "wallpaper": "https://www.yumus.cn/api/?brand=360&type=0",
   "lives": [
@@ -133,14 +133,14 @@
       "ext": ""
     },
     {
-      "key": "cy_yunzhenxiang",
-      "name": "🦶帧享┃影视",
+      "key": "MaiTian",
+      "name": "🌾麦田┃影视",
       "type": 3,
-      "api": "csp_YunZhenXiang",
-      "group": "综合影视",
+      "api": "csp_MaiTian",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 1
+      "filterable": 1,
+      "changeable": 0
     },
     {
       "key": "mtq",
@@ -274,7 +274,7 @@
       "key": "Gz360",
       "name": "🌻瓜子┃影视",
       "type": 3,
-      "api": "csp_Gz360",
+      "api": "csp_GuaZi",
       "searchable": 1,
       "quickSearch": 0,
       "timeout": 12,
@@ -316,7 +316,7 @@
     },
     {
       "key": "JpysWorld",
-      "name": "🥇金牌┃1080P",
+      "name": "🌏金牌┃1080P",
       "type": 3,
       "api": "csp_Jpys",
       "searchable": 1,
