@@ -111,6 +111,11 @@ bl|♨️小哩｜4K测试|type: 3|api: https://gh-proxy.com/raw.githubuserconte
 各种豆采集.py|各种豆采集|type: 3|api: http://150.158.52.248/tgyg/py/各种豆采集.py
 初见影视.py|初见影视.py|type: 3|api: http://150.158.52.248/tgyg/py/初见影视.py
 4k-av|💓‍4k-av|type: 3|api: https://pan.szfx.top/down.php/21da377c5e328d67e943a2acc1947ff3.py
+央库云|🥇央视🔹大全|type: 3|api: https://7337.kstore.vip/xw/py/央库云.py
+央视影视|🥇央视🔹栏目|type: 3|api: https://7337.kstore.vip/xw/py/央视影视.py
+py_金牌|☀金牌🔹备用|type: 3|api: https://7337.kstore.vip/xw/py/金牌影视.py
+py_瓜子|☀瓜子🔹影院|type: 3|api: https://7337.kstore.vip/xw/py/瓜娃子.py
+py_瓜瓜子|☀呱子🔹备用|type: 3|api: https://7337.kstore.vip/xw/py/瓜子.py
 世界听书|世界 • 听书|type: 3|api: https://oss-v1.wangmeipo.cn/236/世界听书.py
 2|👖聚合|type: 3|api: https://jsnz.pages.dev/f/4df9fb60.py
 4|👖娱乐|type: 3|api: https://jsnz.pages.dev/f/26511242.py
@@ -129,11 +134,6 @@ bl|♨️小哩｜4K测试|type: 3|api: https://gh-proxy.com/raw.githubuserconte
 23|👖听书|type: 3|api: https://jsnz.pages.dev/f/d44dd2cf.py
 24|👖有声|type: 3|api: https://jsnz.pages.dev/f/e126d1e4.py
 测试专用|📌测试|type: 3|api: https://jsnz.pages.dev/f/e7124867.py
-央库云|🥇央视🔹大全|type: 3|api: https://7337.kstore.vip/xw/py/央库云.py
-央视影视|🥇央视🔹栏目|type: 3|api: https://7337.kstore.vip/xw/py/央视影视.py
-py_金牌|☀金牌🔹备用|type: 3|api: https://7337.kstore.vip/xw/py/金牌影视.py
-py_瓜子|☀瓜子🔹影院|type: 3|api: https://7337.kstore.vip/xw/py/瓜娃子.py
-py_瓜瓜子|☀呱子🔹备用|type: 3|api: https://7337.kstore.vip/xw/py/瓜子.py
 多多|🌀多多｜1920|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/dd.py
 py_咖啡直播|⚽咖啡🔹球赛|type: 3|api: https://7337.kstore.vip/xw/py/咖啡直播.py
 未来赶不上|赶不上未来|type: 3|api: https://mpimg.cn/down.php/efe726ad69c79898714773fc6ab499af.py

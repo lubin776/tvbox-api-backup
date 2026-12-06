@@ -158,9 +158,9 @@
     },
     {
       "key": "电影天堂",
-      "name": "🌼电影┃天堂🌼",
+      "name": "☀天堂🔹采集",
       "type": 1,
-      "api": "https://caiji.dyttzyapi.com/api.php/provide/vod",
+      "api": "http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/?ac=list",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

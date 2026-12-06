@@ -14,7 +14,7 @@ haiwaikan|海外看|type: 1|api: https://haiwaikan.com/api.php/provide/vod
 优质|优质 | 采集|type: 1|api: https://api.yyzy-tv.vip/inc/apijson.php
 樱花|樱花 | 采集|type: 1|api: https://m3u8.apiyhzy.com/api.php/provide/vod/
 黑木耳|黑木耳 | 采集|type: 1|api: https://json02.heimuer.xyz/api.php/provide/vod/
-电影天堂|🌼电影┃天堂🌼|type: 1|api: https://caiji.dyttzyapi.com/api.php/provide/vod
+电影天堂|☀天堂🔹采集|type: 1|api: http://caiji.dyttzyapi.com/api.php/provide/vod/from/dyttm3u8/at/json/?ac=list
 ikun|ikun | 采集|type: 1|api: https://ikunzyapi.com/api.php/provide/vod/
 旺旺|旺旺 | 采集|type: 1|api: https://api.wwzy.tv/api.php/provide/vod/
 艾旦|艾旦 | 采集|type: 1|api: https://www.lovedan.net/api.php/provide/vod/
