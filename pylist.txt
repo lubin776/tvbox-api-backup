@@ -53,10 +53,13 @@ py_yinhuaone|樱花｜动漫|type: 3|api: https://clun.top/py/yinhuaone.py
 七星短剧|🎬七星丨短剧|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/qxdj.py
 爱听音乐py|♦｜爱听｜音乐|type: 3|api: https://chigua.eu.org/py/爱听音乐.py
 push_agent|UC盘|type: 3|api: https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py
+看客|看客|type: 3|api: https://pan.szfx.top/down.php/5791f643190c0b70cea7eb7845256738.py
 影视iy|影视iy|type: 3|api: https://mpimg.cn/down.php/a9b8ced9c81a230f4239c7c6f4e4d3d3.py
 小鹿|小鹿|type: 3|api: https://mpimg.cn/down.php/2c4900efe3f58cf239fdbbf28f787f59.py
 大师兄|大师兄|type: 3|api: https://mpimg.cn/down.php/9f46cd2d278e847a096e1543fb81329b.py
+爱影视|爱影视|type: 3|api: https://mpimg.cn/down.php/efe726ad69c79898714773fc6ab499af.py
 库克|库克|type: 3|api: https://pan.szfx.top/down.php/0c3d47e0fc18c4f792605869b341f64a.py
+咖咖|咖咖|type: 3|api: https://pan.szfx.top/down.php/481d3eb6170b5e29e6c76306a744874a.py
 河豚|河豚|type: 3|api: https://pan.szfx.top/down.php/557ba3026165030a445ab170c81c6d1f.py
 秒看|秒看|APP|type: 3|api: https://pan.szfx.top/down.php/82192de86986cf1d3146ecdcf3b6dc7d.py
 红果|红果|type: 3|api: https://meow.668yun.top/api/s/75EKQrnPG4inVvDlqfph3ygaFWsZdMv5/红果.py
@@ -66,6 +69,7 @@ SZ|山楂影视|type: 3|api: https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d93
 西瓜|西瓜|type: 3|api: https://meow.668yun.top/api/s/Kp2S08TE7dpIwYVKnJWyFPfdioM6FVTw/西瓜官方（有部分 4k）.py
 懂骗|懂骗|type: 3|api: https://meow.668yun.top/api/s/ZYpfL0zwfl8JPrvmGZiFxSbVo2T83fWN/懂片.py
 移动|移动|type: 3|api: https://meow.668yun.top/api/s/OWI0MAGzodWnJqBlFEC9C1nJ2g1MmOr9/移动4k.py
+小影|小影|type: 3|api: https://meow.668yun.top/api/s/2lGDZxxFqkZsYd8Go7pIZO0FMnZgtU4L/小影.py
 影|影|type: 3|api: https://meow.668yun.top/api/s/NR4CtxMmpYPj4nf1KkkhpDYaH0hX5nC3/影探4K.py
 看剧AI|看剧AI|type: 3|api: https://mpimg.cn/down.php/f05fb3db58ed6eeb41e2e850f4b09115.py
 山木|山木|type: 3|api: https://fastlink.cokey.xyz/f/p6rZcj/%E5%B1%B1%E6%9C%89%E6%9C%A8%E5%85%AE.py
@@ -113,6 +117,7 @@ bl|♨️小哩｜4K测试|type: 3|api: https://gh-proxy.com/raw.githubuserconte
 4k-av|💓‍4k-av|type: 3|api: https://pan.szfx.top/down.php/21da377c5e328d67e943a2acc1947ff3.py
 央库云|🥇央视🔹大全|type: 3|api: https://7337.kstore.vip/xw/py/央库云.py
 央视影视|🥇央视🔹栏目|type: 3|api: https://7337.kstore.vip/xw/py/央视影视.py
+爪子|☀爪子🔹秒播|type: 3|api: https://7337.kstore.vip/xw/py/爪子.py
 py_金牌|☀金牌🔹备用|type: 3|api: https://7337.kstore.vip/xw/py/金牌影视.py
 py_瓜子|☀瓜子🔹影院|type: 3|api: https://7337.kstore.vip/xw/py/瓜娃子.py
 py_瓜瓜子|☀呱子🔹备用|type: 3|api: https://7337.kstore.vip/xw/py/瓜子.py

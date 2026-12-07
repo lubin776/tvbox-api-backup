@@ -1316,6 +1316,51 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "看客",
+      "name": "看客",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/5791f643190c0b70cea7eb7845256738.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "爱影视",
+      "name": "爱影视",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/efe726ad69c79898714773fc6ab499af.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "咖咖",
+      "name": "咖咖",
+      "type": 3,
+      "api": "https://pan.szfx.top/down.php/481d3eb6170b5e29e6c76306a744874a.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "小影",
+      "name": "小影",
+      "type": 3,
+      "api": "https://meow.668yun.top/api/s/2lGDZxxFqkZsYd8Go7pIZO0FMnZgtU4L/小影.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "爪子",
+      "name": "☀爪子🔹秒播",
+      "type": 3,
+      "api": "https://7337.kstore.vip/xw/py/爪子.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "parses": [
