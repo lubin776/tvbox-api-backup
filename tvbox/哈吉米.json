@@ -90,6 +90,12 @@
       }
     },
     {
+      "key": "盘库",
+      "name": "盘库",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/42c2170121ea4d0ce07e0d3dfc4d09d6.py"
+    },
+    {
       "key": "看客",
       "name": "看客",
       "type": 3,
@@ -254,8 +260,8 @@
       "api": "https://mpimg.cn/down.php/ae21421b9e2ae3f513f4518db5ca030c.py"
     },
     {
-      "key": "漫闪",
-      "name": "漫闪",
+      "key": "动漫",
+      "name": "动漫",
       "type": 3,
       "api": "https://mpimg.cn/down.php/37a8852cebefc099a91b65fcccb5a375.py",
       "searchable": 1,
