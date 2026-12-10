@@ -1,10 +1,10 @@
 {
-  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/17d9edc960abb9846381a33009c8b0e7.jpg;md5;847e8bd93214a132475af1099e4cac05",
+  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/dd67600ce22f3791f5147870f097396f.jpg;md5;260ed9feb9da3e76147be7ee9e017005",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
       "key": "点我切源",
-      "name": "片单┃ <二修嘟嘟>",
+      "name": "片单┃ <修复所有>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
