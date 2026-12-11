@@ -1,5 +1,5 @@
 {
-  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;84c994f037b50c8ac206df5a780147be",
+  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;604be9f0607d2683bb2d77d448b3d31f",
   "wallpaper": "https://xn--11x805d.xn--4kq62z5rby2qupq9ub.xyz/",
   "lives": [
     {
@@ -586,6 +586,13 @@
         "type": "rect",
         "ratio": 0.75
       }
+    },
+    {
+      "key": "appfox",
+      "name": "快映|软件",
+      "type": 3,
+      "api": "csp_HBAppFoxCAT",
+      "ext": "https://www.pjb777.top/ky4kbgq7b273.json"
     },
     {
       "key": "appv7dsx",
@@ -1269,12 +1276,6 @@
       "name": "兔小贝|儿歌",
       "type": 3,
       "api": "csp_HBTuXiaoBeiCAT"
-    },
-    {
-      "key": "tongqu",
-      "name": "童趣|儿歌",
-      "type": 3,
-      "api": "csp_HBTongQuCAT"
     },
     {
       "key": "HB36DJ",
