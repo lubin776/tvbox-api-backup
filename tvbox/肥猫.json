@@ -84,8 +84,8 @@
       "timeout": 30,
       "ext": {
         "site_urls": [
-          "http://sd.sduc.site/",
-          "http://sd.sduc.site/"
+          "http://sd.sduc.live/",
+          "http://go.sduc.live/"
         ],
         "threadinfo": {
           "chunksize": 512,

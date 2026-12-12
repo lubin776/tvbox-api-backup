@@ -1,5 +1,5 @@
 {
-  "spider": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261211/zsK1/0X0/12111105.png;md5;ace1ab7192d06f9b897e6da908d2aa63",
+  "spider": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261212/SczR/0X0/12121512.png;md5;368db4a3f4d6d374d13903b7cd34e03f",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
   "sites": [
@@ -725,7 +725,20 @@
       "key": "瓜子影视",
       "name": "瓜子 • 影视",
       "type": 3,
-      "api": "csp_Gz360"
+      "api": "csp_Gz360",
+      "ext": {
+        "site": [
+          "https://sdapi.wjwyms.com",
+          "https://apinew.uozvr.com",
+          "https://api.w32z7vtd.com",
+          "https://apinew.qksov.com",
+          "https://apinew.qwepe.com",
+          "https://gzapi.45366fut.com",
+          "https://gzapi.n55zw7th.com",
+          "https://gzapi.tt9butrf.com",
+          "https://gzapi.unggfd5u.com"
+        ]
+      }
     },
     {
       "key": "厂长影视",

@@ -199,18 +199,6 @@
       "api": "https://meow.668yun.top/api/s/OWI0MAGzodWnJqBlFEC9C1nJ2g1MmOr9/移动4k.py"
     },
     {
-      "key": "小影",
-      "name": "小影",
-      "type": 3,
-      "api": "https://meow.668yun.top/api/s/2lGDZxxFqkZsYd8Go7pIZO0FMnZgtU4L/小影.py"
-    },
-    {
-      "key": "影",
-      "name": "影",
-      "type": 3,
-      "api": "https://meow.668yun.top/api/s/NR4CtxMmpYPj4nf1KkkhpDYaH0hX5nC3/影探4K.py"
-    },
-    {
       "key": "看剧AI",
       "name": "看剧AI",
       "type": 3,
@@ -562,17 +550,6 @@
       ]
     },
     {
-      "key": "聚搜影",
-      "name": "聚搜影视",
-      "type": 3,
-      "style": {
-        "type": "rect",
-        "ratio": 1.485
-      },
-      "api": "https://pan.szfx.top/down.php/56ac2028f2dd8336dccad017927cbef1.py",
-      "ext": "http://43.248.117.123:4680"
-    },
-    {
       "key": "丧尸",
       "name": "丧尸",
       "type": 3,
@@ -623,36 +600,6 @@
       "ext": "http://hucongrong.web3v.work/风水/fxz/lib/tongqu.js"
     },
     {
-      "key": "模拟器",
-      "name": "羊佬壳游戏",
-      "type": 3,
-      "api": "https://pan.uvqzu.cn/f/BpVsd/%E4%BA%91%E6%B8%B8.js"
-    },
-    {
-      "api": "https://newtv.ggff.net/jubaba?token=fhJadO1R",
-      "key": "呜剧",
-      "name": "嗷呜剧(坏了)",
-      "type": 4
-    },
-    {
-      "key": "php_官方资源",
-      "name": "🍎 官方资源(PHP)",
-      "type": 4,
-      "api": "https://php.doube.eu.org/spider/php/官方资源.php"
-    },
-    {
-      "key": "php_电影天堂",
-      "name": "🍎 电影天堂(PHP)",
-      "type": 4,
-      "api": "https://php.doube.eu.org/spider/php/电影天堂.php"
-    },
-    {
-      "key": "php_非凡资源",
-      "name": "🍎 非凡资源(PHP)",
-      "type": 4,
-      "api": "https://php.doube.eu.org/spider/php/非凡资源.php"
-    },
-    {
       "key": "克隆合集",
       "name": "克隆合集",
       "type": 4,
@@ -687,19 +634,10 @@
       "type": 3
     },
     {
-      "key": "裤佬EmbyJS",
-      "name": "Emby",
-      "type": 3,
-      "api": "https://mpimg.cn/down.php/40d30fe3d9671e0d700f1c272bb20aaa.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
-    },
-    {
       "key": "EmbyJS",
       "name": "Emby",
       "type": 3,
-      "api": "https://17264.kstore.space/Emby.js",
+      "api": "https://mpimg.cn/down.php/40d30fe3d9671e0d700f1c272bb20aaa.js",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -724,18 +662,6 @@
       "changeable": 1,
       "quickSearch": 1,
       "filterable": 1
-    },
-    {
-      "key": "裤佬博看听书",
-      "name": "博看丨听书",
-      "type": 3,
-      "api": "https://play.iptv365.org/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/api/drpy2.min.js",
-      "changeable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1
-      },
-      "ext": "https://play.iptv365.org/%E5%A4%A9%E5%A4%A9%E5%BC%80%E5%BF%83/js/博看听书.js"
     },
     {
       "key": "wsycj",
@@ -803,33 +729,10 @@
       "api": "https://mpimg.cn/down.php/64822fa89d2b95024b3d621b379dc166.py"
     },
     {
-      "key": "星辰影院",
-      "name": "🪐星辰",
-      "type": 3,
-      "api": "https://mpimg.cn/down.php/a89881364b7134fb2db0ab0ddeffa018.py"
-    },
-    {
       "key": "哔哩直播",
       "name": "哔哩｜直播",
       "type": 3,
       "api": "https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/webcast/py/BLZB.py"
-    },
-    {
-      "key": "人人影视",
-      "name": "♨️人人｜影视",
-      "type": 3,
-      "api": "https://17264.kstore.space/人人影视.py",
-      "searchable": 1,
-      "quickSearch": 1,
-      "changeable": 1,
-      "filterable": 1
-    },
-    {
-      "key": "皮皮虾",
-      "name": "♨️皮虾｜皮皮",
-      "type": 3,
-      "api": "https://pan.szfx.top/down.php/540e0c721a30390c4f5d2d77b8286905.py",
-      "ext": "http://43.248.117.123:4680"
     },
     {
       "key": "360",
@@ -1696,9 +1599,9 @@
       "url": "https://17264.kstore.space/Parallel"
     },
     {
-      "name": "不知道谁的",
+      "name": "超特解析",
       "type": 1,
-      "url": "http://1.94.244.214:8889/geturl?url="
+      "url": "http://zxy-th1.jsszks.dpdns.org:8090/?url="
     },
     {
       "name": "AB",
