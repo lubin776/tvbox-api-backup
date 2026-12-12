@@ -1,7 +1,6 @@
 py_douban|豆瓣[py]|type: 3|api: https://clun.top/py/douban.py
 py_yangshipin|直播[py]|type: 3|api: https://clun.top/py/yangshipin.py
 py_shortfilm|短剧[py]|type: 3|api: https://clun.top/py/shortfilm.py
-py_apples|苹果[py]|type: 3|api: https://clun.top/py/apples.py
 py_maple|枫叶[py]|type: 3|api: https://clun.top/py/maple.py
 py_juzong|剧踪[py]|type: 3|api: https://clun.top/py/juzong.py
 py_hongguo|红果[py]|type: 3|api: https://clun.top/py/hongguo.py
@@ -70,8 +69,6 @@ SZ|山楂影视|type: 3|api: https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d93
 西瓜|西瓜|type: 3|api: https://meow.668yun.top/api/s/Kp2S08TE7dpIwYVKnJWyFPfdioM6FVTw/西瓜官方（有部分 4k）.py
 懂骗|懂骗|type: 3|api: https://meow.668yun.top/api/s/ZYpfL0zwfl8JPrvmGZiFxSbVo2T83fWN/懂片.py
 移动|移动|type: 3|api: https://meow.668yun.top/api/s/OWI0MAGzodWnJqBlFEC9C1nJ2g1MmOr9/移动4k.py
-小影|小影|type: 3|api: https://meow.668yun.top/api/s/2lGDZxxFqkZsYd8Go7pIZO0FMnZgtU4L/小影.py
-影|影|type: 3|api: https://meow.668yun.top/api/s/NR4CtxMmpYPj4nf1KkkhpDYaH0hX5nC3/影探4K.py
 看剧AI|看剧AI|type: 3|api: https://mpimg.cn/down.php/f05fb3db58ed6eeb41e2e850f4b09115.py
 山木|山木|type: 3|api: https://fastlink.cokey.xyz/f/p6rZcj/%E5%B1%B1%E6%9C%89%E6%9C%A8%E5%85%AE.py
 橘汁|橘汁|type: 3|api: https://mpimg.cn/down.php/9a77fbfdf66962bb95202e05bc5d551f.py
@@ -90,7 +87,6 @@ Acfun|Acfun|type: 3|api: https://fastlink.cokey.xyz/f/XB4Oik/Acfun.py
 华数|🌀华数｜1920|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/华数.py
 jieyingshi|界影|type: 3|api: https://fastlink.cokey.xyz/f/5rMnUd/jieyingshi.py
 文才影视|🌾文才快看|type: 3|api: https://fastlink.cokey.xyz/f/0LYlCj/%E6%96%87%E6%89%8D%E5%BD%B1%E8%A7%86.py
-聚搜影|聚搜影视|type: 3|api: https://pan.szfx.top/down.php/56ac2028f2dd8336dccad017927cbef1.py
 丧尸|丧尸|type: 3|api: https://mpimg.cn/down.php/9678aa77539e99560d71475e0dd0fddd.py
 鬼片网|鬼屋|type: 3|api: https://fastlink.cokey.xyz/f/5EGnHd/%E9%AC%BC%E7%89%87%E7%BD%91.py
 鬼|鬼片之家|type: 3|api: https://fastlink.cokey.xyz/f/nL1Acm/%E9%AC%BC%E7%89%87%E4%B9%8B%E5%AE%B6.py
@@ -99,10 +95,7 @@ jieyingshi|界影|type: 3|api: https://fastlink.cokey.xyz/f/5rMnUd/jieyingshi.py
 界影PY|界影|type: 3|api: https://mpimg.cn/down.php/4440a9a56b6d222647a856452eefb21a.py
 央视PY|丨央视丨|type: 3|api: https://mpimg.cn/down.php/a01436462aacba707ad6b678fe42cfa1.py
 耐看|👀耐看┃|type: 3|api: https://mpimg.cn/down.php/64822fa89d2b95024b3d621b379dc166.py
-星辰影院|🪐星辰|type: 3|api: https://mpimg.cn/down.php/a89881364b7134fb2db0ab0ddeffa018.py
 哔哩直播|📺哔哩｜点播|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/哔哩直播.py
-人人影视|♨️人人｜影视|type: 3|api: https://17264.kstore.space/人人影视.py
-皮皮虾|♨️皮虾｜皮皮|type: 3|api: https://pan.szfx.top/down.php/540e0c721a30390c4f5d2d77b8286905.py
 剧王短剧|剧王｜短剧|type: 3|api: https://git.yylx.win/raw.githubusercontent.com/PizazzGY/NewTVBox/main/movie/py/JWDJ.py
 七猫|七猫｜短剧|type: 3|api: https://mpimg.cn/down.php/fd932d46caef0995cb0b6936f0413946.py
 qw|七味|type: 3|api: https://pan.vron.cn/down.php/64c724e1188ce33d5e8f04eccbcd455e.py
@@ -141,6 +134,13 @@ py_瓜瓜子|☀呱子🔹备用|type: 3|api: https://7337.kstore.vip/xw/py/瓜�
 24|👖听书|type: 3|api: https://jsnz.pages.dev/f/d44dd2cf.py
 25|👖有声|type: 3|api: https://jsnz.pages.dev/f/e126d1e4.py
 测试专用|📌测试|type: 3|api: https://jsnz.pages.dev/f/e7124867.py
+py_apples|苹果[py]|type: 3|api: https://clun.top/py/apples.py
+小影|小影|type: 3|api: https://meow.668yun.top/api/s/2lGDZxxFqkZsYd8Go7pIZO0FMnZgtU4L/小影.py
+影|影|type: 3|api: https://meow.668yun.top/api/s/NR4CtxMmpYPj4nf1KkkhpDYaH0hX5nC3/影探4K.py
+聚搜影|聚搜影视|type: 3|api: https://pan.szfx.top/down.php/56ac2028f2dd8336dccad017927cbef1.py
+星辰影院|🪐星辰|type: 3|api: https://mpimg.cn/down.php/a89881364b7134fb2db0ab0ddeffa018.py
+人人影视|♨️人人｜影视|type: 3|api: https://17264.kstore.space/人人影视.py
+皮皮虾|♨️皮虾｜皮皮|type: 3|api: https://pan.szfx.top/down.php/540e0c721a30390c4f5d2d77b8286905.py
 漫闪|漫闪|type: 3|api: https://mpimg.cn/down.php/37a8852cebefc099a91b65fcccb5a375.py
 20|👖FM|type: 3|api: https://jsnz.pages.dev/f/cec31b11.py
 23|👖听书|type: 3|api: https://jsnz.pages.dev/f/d44dd2cf.py
