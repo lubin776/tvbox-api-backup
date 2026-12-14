@@ -1,5 +1,5 @@
 {
-  "spider": "http://w.junce.dpdns.org/PandaQ261207c.png;md5;5385def0705ac4c16cb7b5d4ea5b28ac",
+  "spider": "https://s1.tuoguanyun.cn/autoupload/f/eja2s/20261214/Wl0r/0X0/PandaQ1214.png;md5;‎3362747efffdddbb8da844a07be8b00c‎",
   "wallpaper": "https://深色壁纸.xxooo.cf/",
   "logo": "http://w.junce.dpdns.org/fm.gif",
   "sites": [
@@ -85,7 +85,9 @@
       "ext": {
         "site_urls": [
           "http://sd.sduc.live/",
-          "http://go.sduc.live/"
+          "http://go.sduc.live/",
+          "http://sd.sduc.store/",
+          "http://go.sduc.store/"
         ],
         "threadinfo": {
           "chunksize": 512,
@@ -231,18 +233,23 @@
       "filterable": 1
     },
     {
-      "key": "蔬菜",
-      "name": "🫛┃蔬菜┃APP",
+      "key": "csp_Tvyb",
+      "name": "🌤︎️┃云播┃影视",
       "type": 3,
-      "api": "csp_AppGet",
-      "ext": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt|88689667dce61725"
+      "api": "csp_Tvyb"
+    },
+    {
+      "key": "白天鹅",
+      "name": "🦆┃天鹅┃APP",
+      "type": 3,
+      "api": "csp_AppTe"
     },
     {
       "key": "csp_Jpys",
       "name": "🥇️┃金牌┃影视",
       "type": 3,
       "api": "csp_Jpys",
-      "ext": "https://y2s52n7.com"
+      "ext": "https://m.vv3nwjk.com"
     },
     {
       "key": "荐片",
@@ -333,6 +340,15 @@
         "ratio": 3.8
       },
       "gridview": "0-0-4.1"
+    },
+    {
+      "key": "csp_Music",
+      "name": "🎤世纪┃音乐",
+      "type": 3,
+      "api": "csp_Music",
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": " http://www.yyugg.com|play "
     },
     {
       "key": "酷狗",
