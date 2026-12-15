@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261214_141732
+TVBox 接口抓取报告  20261215_203316
 ==============================================================
 
 [裤佬线路] okhttp/3.15
@@ -67,9 +67,9 @@ TVBox 接口抓取报告  20261214_141732
   成功URL: http://itv666.cc/aowu/config.webp
 
 [肥猫] okhttp/3.15
-  状态: JSON
+  状态: TEXT
   文件: tvbox/肥猫.json
-  成功URL: http://肥猫.net
+  成功URL: http://w.junce.dpdns.org/fm.gif
 
 [小虎斑] okhttp/3.15
   状态: JSON
