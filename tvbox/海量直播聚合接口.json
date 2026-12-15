@@ -271,30 +271,6 @@
       "source": "宝盒"
     },
     {
-      "name": "虎牙一起看1线",
-      "url": "https://file.icve.com.cn/file_doc/946/41/ECB0A5FBED1D8C4D4E049E95DB9F756F.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "source": "宝盒"
-    },
-    {
-      "name": "斗鱼一起看1线",
-      "url": "https://file.icve.com.cn/file_doc/254/346/3FB56B2C49DF92B3252352FBE5CD00F1.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "source": "宝盒"
-    },
-    {
-      "name": "B站直播1线",
-      "url": "https://file.icve.com.cn/file_doc/220/1003/370FAE41BD301F89BA1FCD6FDB8D5BD6.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "source": "宝盒"
-    },
-    {
-      "name": "YY轮播1线",
-      "url": "https://file.icve.com.cn/file_doc/178/700/2C9AF1F98DBC1523826C0CD4DA8D8947.m3u",
-      "ua": "okHttp/Mod-1.5.0.0",
-      "source": "宝盒"
-    },
-    {
       "name": "📡央视频",
       "url": "https://mpimg.cn/down.php/caac7a6dae8f835257a11e7a11291bf2.txt",
       "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8066.0 Safari/537.36",
@@ -391,19 +367,19 @@
       "source": "挺好"
     },
     {
-      "name": "虎牙一起看2线",
+      "name": "虎牙一起看1线",
       "url": "https://ztha.top/TVBox/lib/huyayqk.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "source": "挺好"
     },
     {
-      "name": "斗鱼一起看2线",
+      "name": "斗鱼一起看1线",
       "url": "https://ztha.top/TVBox/lib/douyuyqk.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "source": "挺好"
     },
     {
-      "name": "YY轮播2线",
+      "name": "YY轮播1线",
       "url": "https://ztha.top/TVBox/lib/yylunbo.m3u",
       "ua": "okHttp/Mod-1.5.0.0",
       "source": "挺好"
@@ -451,19 +427,19 @@
       "source": "真六"
     },
     {
-      "name": "虎牙一起看3线",
+      "name": "虎牙一起看2线",
       "url": "https://9877.kstore.space/Live/huyayqk.m3u",
       "ua": "okhttp/3.15",
       "source": "真六"
     },
     {
-      "name": "斗鱼一起看3线",
+      "name": "斗鱼一起看2线",
       "url": "https://9877.kstore.space/Live/douyuyqk.m3u",
       "ua": "okhttp/3.15",
       "source": "真六"
     },
     {
-      "name": "YY轮播3线",
+      "name": "YY轮播2线",
       "url": "https://9877.kstore.space/Live/yylunbo.m3u",
       "ua": "okhttp/3.15",
       "source": "真六"
