@@ -1406,6 +1406,15 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "py_Egg",
+      "name": "蛋蛋[py]",
+      "type": 3,
+      "api": "https://clun.top/py/ddmf.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
   "parses": [
