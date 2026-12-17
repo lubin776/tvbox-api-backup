@@ -16,7 +16,7 @@
     },
     {
       "key": "配置中心",
-      "name": "🌐配置中心｜12.03版｜先扫网盘才可看自扫站源",
+      "name": "🌐配置中心｜12.17版｜先扫网盘才可看自扫站源",
       "type": 3,
       "api": "csp_Config",
       "searchable": 0,
@@ -43,8 +43,8 @@
       "ext": {
         "apiUrls": [
           "https://danmu.qianting168.com/456765847636987622146901|3弹幕源1",
-          "https://dandan.wenjian.de/wenjian|3弹幕源2",
-          "https://danmu.cynn.top/cynnsq|3弹幕源3"
+          "https://danmu.iyo.us.ci/theft-dastardly-prognosis-hula-agenda2-dropkick|3弹幕源2",
+          "https://dandan.wenjian.de/wenjian|3弹幕源3"
         ],
         "titleMappingsUrl": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/yins.png"
       }
@@ -63,12 +63,14 @@
       }
     },
     {
-      "name": "♨️太奇｜4K线路",
-      "key": "AppV7Mtq",
+      "name": "♨️梦栖｜4K线路",
+      "key": "AppMq",
       "type": 3,
       "jar": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/aw.png",
-      "api": "csp_AppV7Amns",
-      "ext": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/AppV7Mtq"
+      "api": "csp_AppMqAmns",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1
     },
     {
       "key": "咕噜",
@@ -109,21 +111,6 @@
         "package": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/com.yf.lelian",
         "buildNumber": "2001",
         "buildSignature": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/A40DA80A59D170CAA950CF15C18C454D47A39B26989D8B640ECD745BA71BF5DC"
-      }
-    },
-    {
-      "key": "蓝鹰",
-      "name": "♨️蓝鹰｜4K线路",
-      "type": 3,
-      "api": "csp_AppQi",
-      "searchable": 1,
-      "changeable": 1,
-      "ext": {
-        "url": "http://103.217.190.91:5566",
-        "dataKey": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/hagYExMdMkeWfemK",
-        "dataIv": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/hagYExMdMkeWfemK",
-        "init": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/initV122",
-        "ua": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/okhttp/3.10.0"
       }
     },
     {
@@ -171,7 +158,28 @@
       "key": "瓜子影视",
       "name": "🌀瓜子｜3K线路",
       "type": 3,
-      "api": "csp_Gz360"
+      "api": "csp_Gz360",
+      "ext": {
+        "site": [
+          "https://sdapi.wjwyms.com",
+          "https://apinew.uozvr.com",
+          "https://api.w32z7vtd.com",
+          "https://apinew.qksov.com",
+          "https://apinew.qwepe.com",
+          "https://gzapi.45366fut.com",
+          "https://gzapi.n55zw7th.com",
+          "https://gzapi.tt9butrf.com",
+          "https://gzapi.unggfd5u.com"
+        ]
+      }
+    },
+    {
+      "name": "🌀太奇｜1920",
+      "key": "AppV7Mtq",
+      "type": 3,
+      "jar": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/aw.png",
+      "api": "csp_AppV7Amns",
+      "ext": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/AppV7Mtq"
     },
     {
       "name": "🌀粉猪｜1920",
@@ -195,7 +203,7 @@
       "type": 3,
       "api": "csp_AppV7",
       "ext": {
-        "host": "http://app2.dsx.ac/ndsx.php",
+        "host": "http://appp.dsx.ac/ndsx.php",
         "version": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/4.0.6",
         "version_number": "4006",
         "pk_id": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/com.qdsj.zxt.hzjc",
@@ -204,15 +212,8 @@
         "apk_length": "59954699",
         "platform": "",
         "platform_version": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/TP1A.220624.014",
-        "user_agent": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/Dart/3.11 (dart:io)",
-        "private_key": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/MIICdgIBADANBgkqhkiG9w0BAQEFAASCAmAwggJcAgEAAoGBAO9omsi+ys7fmBH3w1d0DfvRAQlj0wLB1BI3Xsb9WSiu4lEc1Me+XubnzTxaQPCBbnuZURerRrO981n9GhsQkDcWmtW+X1mpCllOWt8bbnWwKPsHqemRFxncDWE/d0nA9yrZn6nLVy/J7DJ3cVJlIs9bNLArqEiR8KVrAf1PNSLXAgMBAAECgYBGPn3z2q8s5cP7uaOSHFYiBZ/1PlniXDa6JY7ked9YJX/35qqz9LJps6evRpf5OTDOiRyXAkUbZedqBu5K9KArSGVyxp/Vym4b0siEVeM8qq9Gbf74lHPH+L+X/NmXemydwZHR1lU9PiLJVMsh8o6aAazkB8ijZcsNMyYZUSH36QJBAPvHq511Uz45lx5BtVSZClcUnqPRFSmNnRdjATikDzFTObemnGJU3eL/7VIPWtjEj9LvGP/WyX6gyo1zKc8BRtUCQQDza9oFnSmMHPkvrll/zMxcy3FeOTW0hctBhdIMbBmjJJyhlfTmBOvxwm8I91F05ydkSZ1yLuLhAjLxbjqs2fD7AkB/KOHQvW+UTqu22ULGfiCNyFkyrSc9/EqphBQa0ijmJX1R9nCm7Ou/eLgYKK8eKW/l/WGn3IeZT4XdGJu185QdAkBthqmivQRktuSoP5qlllCdsCxiaPtxLoI2CTBpxnoCngab7g0zMiO3s/Sh5CYSo69lwHnHVrFe7M5fM2nTPHzhAkEAiJETUvYFwCVKNGTYMzUg7v3QblqYXB+IhzcU37sHZOn6a46V5eJDadavIvuEmoxJHWTybi+1ZkN7LeUUg4ylCw=="
+        "user_agent": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/Dart/3.11 (dart:io)"
       }
-    },
-    {
-      "key": "妙看",
-      "name": "🌀妙看｜1920",
-      "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/4kvms.py"
     },
     {
       "key": "高清点播",
@@ -225,16 +226,6 @@
       "name": "🌀星辰｜1920",
       "type": 3,
       "api": "csp_XingChen"
-    },
-    {
-      "key": "厂长影视",
-      "name": "🌀厂长｜1920",
-      "type": 3,
-      "api": "csp_Czsapp",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://www.4kcz.com"
     },
     {
       "key": "剧圈",
@@ -269,7 +260,7 @@
         "host": "",
         "site": "https://dyttandroid04-1372779881.cos.ap-shanghai.myqcloud.com/app_dyttandroid.txt",
         "version": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/3.0.0.7",
-        "decrypt": "0"
+        "decrypt": "1"
       }
     },
     {
@@ -309,7 +300,7 @@
         "host": "",
         "site": "https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt",
         "version": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/1.0.0.3",
-        "decrypt": "0"
+        "decrypt": "1"
       }
     },
     {
@@ -391,12 +382,6 @@
       "type": 3,
       "api": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/hgdj.py",
       "genre": "shortdrama"
-    },
-    {
-      "key": "七星短剧",
-      "name": "🎬七星丨短剧",
-      "type": 3,
-      "api": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/qxdj.py"
     },
     {
       "key": "百度短剧",
@@ -498,8 +483,8 @@
       "changeable": 1,
       "ext": {
         "site": [
-          "http://oo.sduc.site",
-          "http://sd.sduc.site"
+          "http://sd.sduc.live",
+          "http://go.sduc.store"
         ]
       }
     },
@@ -653,7 +638,13 @@
       "api": "csp_Libvio",
       "searchable": 1,
       "quickSearch": 1,
-      "ext": "https://www.libvio.to",
+      "ext": {
+        "site": [
+          "https://libvio.host",
+          "https://www.libvio.to",
+          "https://libviobd.com"
+        ]
+      },
       "timeout": 60
     },
     {
@@ -697,21 +688,7 @@
       "filterable": 1,
       "ext": {
         "site": [
-          "https://4kzn.cc"
-        ]
-      }
-    },
-    {
-      "key": "小丑",
-      "name": "🌐小丑｜4K自扫",
-      "type": 3,
-      "api": "csp_4KZhinan",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "site": [
-          "https://4kxc.com"
+          "https://4kzn.com"
         ]
       }
     },
@@ -720,12 +697,6 @@
       "name": "🌈漫国｜动漫",
       "type": 3,
       "api": "csp_AnimeGHG"
-    },
-    {
-      "key": "巴士动漫",
-      "name": "🌈巴士｜动漫",
-      "type": 3,
-      "api": "csp_AnimeBashi"
     },
     {
       "key": "去看吧",
@@ -738,19 +709,12 @@
       "ext": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/去看吧.png"
     },
     {
-      "key": "赏月动漫",
-      "name": "🌈赏月｜动漫",
-      "type": 3,
-      "api": "csp_AnimeTsukimi"
-    },
-    {
       "key": "荐片",
       "name": "🧲荐片｜磁力",
       "api": "csp_JianPian",
       "type": 3,
       "ext": {
         "site": [
-          "https://www.whhyn.com",
           "https://www.zxfmj.com"
         ]
       }
