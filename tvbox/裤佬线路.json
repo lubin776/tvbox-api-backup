@@ -25,7 +25,7 @@
     {
       "name": "👖裤佬虎牙直播",
       "type": 0,
-      "url": "https://hyhy.445569.xyz/live.m3u"
+      "url": "https://hhhy.445569.xyz/live.m3u"
     },
     {
       "name": "👖裤佬斗鱼直播",
@@ -58,9 +58,9 @@
       "url": "https://tiktok.445569.xyz/live.m3u"
     },
     {
-      "name": "🍿咪咕TV直播",
-      "type": 0,
-      "url": "http://8.137.121.66:20241"
+      "name": "🍿华视界APP抓包",
+      "type": 1,
+      "url": "http://39.103.61.252:1230//hsj_live.php?token=28ac208ab34373b02f76de624851fabf"
     }
   ],
   "sites": [
@@ -192,53 +192,53 @@
     },
     {
       "key": "19",
-      "name": "👖T4",
-      "type": 4,
-      "api": "https://banyeomni.780420.xyz:17777/api/tvbox/source/2097848348508688384?token=banye666"
-    },
-    {
-      "key": "20",
       "name": "👖Emby",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/696546f2.js"
     },
     {
-      "key": "21",
+      "key": "20",
       "name": "👖FM",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/cec31b11.py"
     },
     {
-      "key": "22",
+      "key": "21",
       "name": "👖API",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/cf616b2f.py"
     },
     {
-      "key": "23",
+      "key": "22",
       "name": "👖少儿",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/6b9e7fca.js"
     },
     {
-      "key": "24",
+      "key": "23",
       "name": "👖听书",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/d44dd2cf.py"
     },
     {
-      "key": "25",
+      "key": "24",
       "name": "👖有声",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/e126d1e4.py"
     },
     {
-      "key": "26",
+      "key": "25",
       "name": "👖戏曲",
       "type": 3,
       "api": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/js/drpy2.min.js",
       "changeable": 0,
       "ext": "https://gh-proxy.org/https://raw.githubusercontent.com/wliqi495-create/jaychouqq/refs/heads/main/yingshi/js1/分享xq.js"
+    },
+    {
+      "key": "26",
+      "name": "👖广东",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/06370ddf.py"
     },
     {
       "key": "测试专用",

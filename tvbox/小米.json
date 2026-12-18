@@ -1,5 +1,5 @@
 {
-  "spider": "https://nim-nosdn.netease.im/NTE4NDEwOA%3D%3D/bmltYV8yMDg2MzU4NTY2MDJfMTc5NzQ5MjE4NDAzOV8wODI5N2U3MC1hN2E4LTQyN2QtYTZiNC1hOTdiYjRiOWYxNjI%3D;md5;262b2f376e8fdf2a022253f699dc4492",
+  "spider": "https://nim-nosdn.netease.im/NTE4NDEwOA%3D%3D/bmltYV8yMDg2MzU4NTY2MDJfMTc5NzU4MTMxMjI2OV8yZmI4ZmFlNS0yMDEyLTRiNTAtYTk0Yi1iNjk0NzZlYjBlNTI%3D;md5;262b2f376e8fdf2a022253f699dc4492",
   "logo": "https://i.guancha.cn/bbs/2026/10/31/20261031121318i8530aef7.jpg",
   "wallpaper": "https://www.yumus.cn/api/?brand=360&type=0",
   "lives": [
@@ -327,6 +327,24 @@
         "danmu": true,
         "danmu_api": "https://dm.211.li/nonay"
       }
+    },
+    {
+      "key": "AiZj",
+      "name": "📺爱追剧┃追剧",
+      "type": 3,
+      "api": "csp_AiZj",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "NiuFan",
+      "name": "🐂牛番┃动漫",
+      "type": 3,
+      "api": "csp_NiuFan",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "xifan",

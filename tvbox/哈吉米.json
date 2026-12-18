@@ -81,7 +81,7 @@
       "api": "csp_SuperframeSpider"
     },
     {
-      "key": "push_agent",
+      "key": "push_agent1",
       "name": "UC盘",
       "type": 3,
       "api": "https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py",
