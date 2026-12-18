@@ -1139,9 +1139,9 @@
     },
     {
       "key": "21",
-      "name": "👖FM",
+      "name": "👖API",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/cec31b11.py",
+      "api": "https://jsnz.pages.dev/f/cf616b2f.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1157,9 +1157,9 @@
     },
     {
       "key": "24",
-      "name": "👖听书",
+      "name": "👖有声",
       "type": 3,
-      "api": "https://jsnz.pages.dev/f/d44dd2cf.py",
+      "api": "https://jsnz.pages.dev/f/e126d1e4.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1412,6 +1412,24 @@
       "name": "蛋蛋[py]",
       "type": 3,
       "api": "https://clun.top/py/ddmf.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "push_agent1",
+      "name": "UC盘",
+      "type": 3,
+      "api": "https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "26",
+      "name": "👖广东",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/06370ddf.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
