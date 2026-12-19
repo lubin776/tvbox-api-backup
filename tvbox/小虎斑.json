@@ -1,5 +1,5 @@
 {
-  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;fb76848a665f05a9d2cf0d5c427e112d",
+  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;8fc27b1b4d90127d55b0062ae99ad363",
   "wallpaper": "https://xn--11x805d.xn--4kq62z5rby2qupq9ub.xyz/",
   "lives": [
     {
@@ -679,6 +679,13 @@
       "api": "csp_HBGuLuCAT"
     },
     {
+      "key": "wencai",
+      "name": "文才|软件",
+      "type": 3,
+      "api": "csp_HBXinShiXunCAT",
+      "ext": "http://hb.小虎斑.site:25252/{\"name\":\"文才\",\"host\":\"https:/www.sizhengxt.com\"}"
+    },
+    {
       "key": "huangya",
       "name": "黄鸭|软件",
       "type": 3,
@@ -993,11 +1000,24 @@
       "ext": "https://cj.rycjapi.com/api.php/provide/vod/"
     },
     {
+      "key": "modu",
+      "name": "魔都|网站",
+      "type": 3,
+      "api": "csp_HBcms10CAT",
+      "ext": "https://www.mdzyapi.com/api.php/provide/vod/"
+    },
+    {
       "key": "zhinan",
       "name": "指南|网站",
       "type": 3,
       "api": "csp_HBZhiNanCAT",
       "ext": "https://4kzn.cc"
+    },
+    {
+      "key": "ikanbot",
+      "name": "爱看|网站",
+      "type": 3,
+      "api": "csp_HBIkanBotCAT"
     },
     {
       "key": "xifan",
