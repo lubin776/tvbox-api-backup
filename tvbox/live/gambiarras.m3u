@@ -87,6 +87,10 @@ https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8
 #EXTGRP:Variedades
 https://video05.logicahost.com.br/gbsstudio/gbsstudio/playlist.m3u8
 
+#EXTINF:-1 group-title="Variedades" tvg-id="Canal25Jundiai.br" tvg-name="Canal 25 Jundiai" tvg-logo="https://i.imgur.com/7igGMwH.png", Canal 25 Jundiai
+#EXTGRP:Variedades
+https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
+
 #EXTINF:-1 group-title="Variedades" tvg-id="Local.canal5tr.br" tvg-name="Canal 5 TR" tvg-logo="https://www.canal5tr.com.br/imagens/canal5_logo.png", Canal 5 TR
 #EXTGRP:Variedades
 https://video05.logicahost.com.br/canal05/canal05/playlist.m3u8
@@ -134,6 +138,10 @@ https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-id="Local.cbtvplay.br" tvg-name="CBTV Play" tvg-logo="https://i.postimg.cc/htgntm8L/cbtv-play.jpg", CBTV Play
 #EXTGRP:Variedades
 https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8
+
+#EXTINF:-1 group-title="Variedades" tvg-id="Local.cloudingtv.br" tvg-name="Clouding TV" tvg-logo="https://i.postimg.cc/x1wPhzpF/clouding_tv_2.jpg", Clouding TV
+#EXTGRP:Variedades
+https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
 
 #EXTINF:-1 group-title="Variedades" tvg-id="Local.coletivatv.br" tvg-name="Coletiva TV" tvg-logo="https://i.postimg.cc/VkLNrGYr/coletiva-tv.png", Coletiva TV
 #EXTGRP:Variedades
@@ -287,6 +295,10 @@ https://cdn-6.nxplay.com.br/RECORD_SP/index.m3u8
 #EXTGRP:Variedades
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 
+#EXTINF:-1 group-title="Variedades" tvg-id="Local.redeclassic.br" tvg-name="Rede Classic" tvg-logo="https://i.postimg.cc/gjcYsML8/rede-classic.jpg", Rede Classic
+#EXTGRP:Variedades
+https://srv2.zcast.com.br/redenovelas/redenovelas/playlist.m3u8
+
 #EXTINF:-1 group-title="Variedades" tvg-id="RedeCNTRiodeJaneiro.br" tvg-name="Rede CNT Rio de Janeiro" tvg-logo="https://i.imgur.com/jcasAmw.png", Rede CNT Rio de Janeiro
 #EXTGRP:Variedades
 http://186.219.52.187/cnt/index.m3u8
@@ -334,6 +346,10 @@ https://video05.logicahost.com.br/rsnews/rsnews/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-id="Local.rstv.br" tvg-name="RS TV" tvg-logo="https://i.postimg.cc/SNPGQ7jC/rs-tv.png", RS TV
 #EXTGRP:Variedades
 https://video07.logicahost.com.br/rstv1/rstv1/playlist.m3u8
+
+#EXTINF:-1 group-title="Variedades" tvg-id="SBTInterior.br" tvg-name="SBT Interior" tvg-logo="https://i.imgur.com/IkZfa4j.png", SBT Interior
+#EXTGRP:Variedades
+https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
 
 #EXTINF:-1 group-title="Variedades" tvg-id="SBTNacional.br" tvg-name="SBT Nacional" tvg-logo="https://i.imgur.com/tc1ALuu.png", SBT Nacional
 #EXTGRP:Variedades
@@ -849,10 +865,6 @@ http://186.219.52.187/jp_news/index.m3u8
 #EXTGRP:Notícias
 https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.m3u8
 
-#EXTINF:-1 group-title="Notícias" tvg-id="PlenaTV.br" tvg-name="Plena TV" tvg-logo="https://i.imgur.com/lH4RT7b.png", Plena TV
-#EXTGRP:Notícias
-https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
-
 #EXTINF:-1 group-title="Notícias" tvg-id="RecordNews.br" tvg-name="Record News" tvg-logo="https://i.imgur.com/HZDRG0K.png", Record News
 #EXTGRP:Notícias
 http://170.83.16.50/RECORD_NEWS/index.m3u8
@@ -1131,18 +1143,6 @@ http://170.83.16.50/BAND_SPORTS/index.m3u8
 #EXTGRP:Esportes
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/1080p-cc/index.m3u8
 
-#EXTINF:-1 group-title="Esportes" tvg-id="Local.feed.public_catalog%3AESPN.br%3ASD.br" tvg-name="ESPN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png", ESPN
-#EXTGRP:Esportes
-http://181.78.197.59:8000/play/a07z/index.m3u8
-
-#EXTINF:-1 group-title="Esportes" tvg-id="Local.feed.public_catalog%3AESPN3.br%3ASD.br" tvg-name="ESPN 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png", ESPN 3
-#EXTGRP:Esportes
-http://181.78.197.59:8000/play/a081/index.m3u8
-
-#EXTINF:-1 group-title="Esportes" tvg-id="Local.feed.public_catalog%3AESPN4.br%3ASD.br" tvg-name="ESPN 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png", ESPN 4
-#EXTGRP:Esportes
-http://181.78.197.59:8000/play/a07n/index.m3u8
-
 #EXTINF:-1 group-title="Esportes" tvg-id="Local.rssports.br" tvg-name="RS SPORTS" tvg-logo="https://i.postimg.cc/Ghfj3J9t/rs-sport01.png", RS SPORTS
 #EXTGRP:Esportes
 https://video07.logicahost.com.br/rssports01/rssports01/playlist.m3u8
@@ -1296,6 +1296,12 @@ http://170.83.16.50/FISH_TV/index.m3u8
 #EXTINF:-1 group-title="Outdoor" tvg-id="TerraViva.br" tvg-name="Terra Viva" tvg-logo="https://i.imgur.com/wnYsE3O.png", Terra Viva
 #EXTGRP:Outdoor
 http://170.83.16.50/TERRA_VIVA/index.m3u8
+
+### Canais Shop
+
+#EXTINF:-1 group-title="Shop" tvg-id="1001Noites.br" tvg-name="1001 Noites" tvg-logo="https://i.imgur.com/dWA9y2J.png", 1001 Noites
+#EXTGRP:Shop
+https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
 
 ### Canais Viagem
 

@@ -23,7 +23,6 @@ py_yangguang|阳光影视[py]|type: 3|api: https://clun.top/py/yangguang.py
 py_saohuo|骚火影视[py]|type: 3|api: https://clun.top/py/saohuo.py
 py_duoduo|多多影视[py]|type: 3|api: https://clun.top/py/duoduo.py
 py_oule|欧乐影院[py]|type: 3|api: https://clun.top/py/oule.py
-py_juok3|剧OK[py]|type: 3|api: https://clun.top/py/juok3.py
 py_fqdm|番茄动漫[py]|type: 3|api: https://clun.top/py/fqdm.py
 py_高清电影|高清电影[py]|type: 3|api: https://clun.top/py/高清电影.py
 py_金牌影院|金牌影院[py]|type: 3|api: https://clun.top/py/goldmedal.py
@@ -130,8 +129,10 @@ py_瓜瓜子|☀呱子🔹备用|type: 3|api: https://7337.kstore.vip/xw/py/瓜�
 21|👖API|type: 3|api: https://jsnz.pages.dev/f/cf616b2f.py
 23|👖听书|type: 3|api: https://jsnz.pages.dev/f/d44dd2cf.py
 24|👖有声|type: 3|api: https://jsnz.pages.dev/f/e126d1e4.py
-26|👖广东|type: 3|api: https://jsnz.pages.dev/f/06370ddf.py
+26|👖课堂|type: 3|api: https://jsnz.pages.dev/f/f7921d29.py
+27|👖广东|type: 3|api: https://jsnz.pages.dev/f/06370ddf.py
 测试专用|📌测试|type: 3|api: https://jsnz.pages.dev/f/e7124867.py
+py_juok3|剧OK[py]|type: 3|api: https://clun.top/py/juok3.py
 push_agent|UC盘|type: 3|api: https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py
 22|👖API|type: 3|api: https://jsnz.pages.dev/f/cf616b2f.py
 25|👖有声|type: 3|api: https://jsnz.pages.dev/f/e126d1e4.py

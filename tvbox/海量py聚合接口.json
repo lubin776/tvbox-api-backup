@@ -1427,6 +1427,15 @@
     },
     {
       "key": "26",
+      "name": "👖课堂",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/f7921d29.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "27",
       "name": "👖广东",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/06370ddf.py",
