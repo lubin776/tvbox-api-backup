@@ -1,5 +1,5 @@
 {
-  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;8fc27b1b4d90127d55b0062ae99ad363",
+  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;437fe8c3d21fd532e9c8259fd83a6aa5",
   "wallpaper": "https://xn--11x805d.xn--4kq62z5rby2qupq9ub.xyz/",
   "lives": [
     {
@@ -690,6 +690,15 @@
       "name": "黄鸭|软件",
       "type": 3,
       "api": "csp_HBHuangYaCAT"
+    },
+    {
+      "key": "jumi",
+      "name": "剧迷|软件",
+      "type": 3,
+      "api": "csp_HBJumiTvCAT",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     },
     {
       "key": "xiqudd",

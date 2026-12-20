@@ -236,6 +236,12 @@
     },
     {
       "key": "26",
+      "name": "👖课堂",
+      "type": 3,
+      "api": "https://jsnz.pages.dev/f/f7921d29.py"
+    },
+    {
+      "key": "27",
       "name": "👖广东",
       "type": 3,
       "api": "https://jsnz.pages.dev/f/06370ddf.py"
