@@ -1,5 +1,5 @@
 {
-  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;8d144acda43adb462c8c6fb0d1c9824a",
+  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;42a813ce9008c0e70a19d209a68e6031",
   "wallpaper": "https://xn--11x805d.xn--4kq62z5rby2qupq9ub.xyz/",
   "lives": [
     {
@@ -1045,6 +1045,12 @@
       "name": "爱看|网站",
       "type": 3,
       "api": "csp_HBIkanBotCAT"
+    },
+    {
+      "key": "xingchen",
+      "name": "星辰|网站",
+      "type": 3,
+      "api": "csp_HBXingChenCAT"
     },
     {
       "key": "xifan",

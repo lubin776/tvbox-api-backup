@@ -1,5 +1,5 @@
 {
-  "spider": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261222/r0qa/0X0/12221947.png;md5;7e98618e2c901051171089982f3a564c",
+  "spider": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261223/hPFG/0X0/12232325.png;md5;42a519b621f5590c5d8c963b40dcb5b8",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
   "sites": [
@@ -55,6 +55,15 @@
       "name": "天鹅 • APP",
       "type": 3,
       "api": "csp_AppTe",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "看么",
+      "name": "看么 • APP",
+      "type": 3,
+      "api": "csp_KanJuMe",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -248,6 +257,19 @@
         "dataIv": "https://9877.kstore.space/oW5UxZ5kWVr1DI69",
         "init": "https://9877.kstore.space/initV122",
         "ua": "https://9877.kstore.space/okhttp/3.10.0"
+      }
+    },
+    {
+      "key": "星缘",
+      "name": "星梦 • APP",
+      "type": 3,
+      "api": "csp_AppGet",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": "https://ys.vidz.asia/yz.txt",
+        "dataKey": "https://9877.kstore.space/29f93259f461f29c",
+        "dataIv": "https://9877.kstore.space/29f93259f461f29c"
       }
     },
     {
@@ -525,8 +547,8 @@
       "quickSearch": 1,
       "ext": {
         "site": [
-          "https://www.hdmoli.me",
-          "https://www.hdmoli.org"
+          "https://www.hdmoli.com",
+          "https://www.hdmoli.pro"
         ]
       },
       "timeout": 60

@@ -38,16 +38,6 @@
       "url": "https://kugou.445569.xyz/live.m3u"
     },
     {
-      "name": "👖裤佬来疯直播",
-      "type": 0,
-      "url": "https://laifeng.445569.xyz/live.m3u"
-    },
-    {
-      "name": "👖裤佬百战直播",
-      "type": 0,
-      "url": "https://baizhan.445569.xyz/live.m3u"
-    },
-    {
       "name": "👖裤佬Twitch直播",
       "type": 0,
       "url": "https://twitch.445569.xyz/live.m3u"
@@ -189,6 +179,12 @@
       "name": "👖PHP",
       "type": 4,
       "api": "http://jiduo.3116598.xyz/PHP/pkty.php"
+    },
+    {
+      "key": "t4",
+      "name": "👖T4",
+      "type": 4,
+      "api": "http://8.134.205.252:39466/pz/sx4k.php/api.php/provide/vod/?ac=list"
     },
     {
       "key": "19",
