@@ -75,10 +75,6 @@ https://awtv.nuvemplay.live/hls/stream.m3u8
 #EXTGRP:Variedades
 https://video01.brascast.com/bdctv/bdctv/playlist.m3u8
 
-#EXTINF:-1 group-title="Variedades" tvg-id="BoasNovas.br" tvg-name="Boas Novas" tvg-logo="https://i.imgur.com/ZqhizdP.png", Boas Novas
-#EXTGRP:Variedades
-https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
-
 #EXTINF:-1 group-title="Variedades" tvg-id="Local.brkstv.br" tvg-name="BRKS TV" tvg-logo="https://i.postimg.cc/qv3Ftr9t/brks-tv.jpg", BRKS TV
 #EXTGRP:Variedades
 https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8
@@ -323,7 +319,7 @@ https://video01.logicahost.com.br/websptv/websptv/playlist.m3u8
 #EXTGRP:Variedades
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 
-#EXTINF:-1 group-title="Variedades" tvg-id="Local.feed.public_catalog%3ARedeTV.br%3ASD.br" tvg-name="Rede TV! SD" tvg-logo="https://i.imgur.com/ZJgD38F.png", Rede TV! SD
+#EXTINF:-1 group-title="Variedades" tvg-id="RedeTV.br" tvg-name="Rede TV! SD" tvg-logo="https://i.imgur.com/ZJgD38F.png", Rede TV! SD
 #EXTGRP:Variedades
 http://170.83.16.50/REDE_TV/index.m3u8
 
@@ -370,10 +366,6 @@ https://parecisfmlive.brasilstream.com.br/hls/parecisfmlive/index.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-id="SOUTV.br" tvg-name="SOU TV" tvg-logo="https://i.ibb.co/8cKmCNm/ezgif-com-gif-maker.png", SOU TV
 #EXTGRP:Variedades
 https://video10.logicahost.com.br/soutv/soutv/playlist.m3u8
-
-#EXTINF:-1 group-title="Variedades" tvg-id="Local.tv100caipira.br" tvg-name="TV 100% Caipira" tvg-logo="https://i.postimg.cc/c1wbFHtp/tv-caipira.jpg", TV 100% Caipira
-#EXTGRP:Variedades
-https://video10.logicahost.com.br/caipira/caipira/playlist.m3u8
 
 #EXTINF:-1 group-title="Variedades" tvg-id="TVACritica.br" tvg-name="TV A Critica" tvg-logo="https://i.imgur.com/j51rBro.png", TV A Critica
 #EXTGRP:Variedades
@@ -769,10 +761,6 @@ https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTGRP:Infantil
 https://stmv1.voxtvhd.com.br/canalinfantil/canalinfantil/playlist.m3u8
 
-#EXTINF:-1 group-title="Infantil" tvg-id="DumDum.br" tvg-name="DumDum" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg", DumDum
-#EXTGRP:Infantil
-http://186.219.52.187/zoomoo/index.m3u8
-
 #EXTINF:-1 group-title="Infantil" tvg-id="FoxKids.br" tvg-name="Fox Kids" tvg-logo="https://i.postimg.cc/WbMWR38h/fox-kids-network.jpg", Fox Kids
 #EXTGRP:Infantil
 https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o
@@ -1001,10 +989,6 @@ http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
 #EXTGRP:Entretenimento
 https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
 
-#EXTINF:-1 group-title="Entretenimento" tvg-id="TVVicosa.br" tvg-name="TV Vicosa" tvg-logo="https://i.imgur.com/TZF55f9.png", TV Vicosa
-#EXTGRP:Entretenimento
-http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
-
 #EXTINF:-1 group-title="Entretenimento" tvg-id="TVZoom.br" tvg-name="TV Zoom" tvg-logo="https://i.imgur.com/jCGrjf5.png", TV Zoom
 #EXTGRP:Entretenimento
 https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
@@ -1085,7 +1069,7 @@ https://tv02.zas.media:1936/redesuper/redesuper/chunklist_w232136848.m3u8
 
 #EXTINF:-1 group-title="Religião" tvg-id="RedeVida.br" tvg-name="Rede Vida" tvg-logo="https://i.imgur.com/mP1qfp2.png", Rede Vida
 #EXTGRP:Religião
-http://46.151.196.223:14244
+http://186.219.52.187/rede_vida/index.m3u8
 
 #EXTINF:-1 group-title="Religião" tvg-id="523337" tvg-name="Rede Vida" tvg-logo="https://i.postimg.cc/C5n51dFq/rede-vidatv.png", Rede Vida
 #EXTGRP:Religião
@@ -1114,6 +1098,10 @@ http://170.83.16.50/TV_EVANGELIZAR/index.m3u8
 #EXTINF:-1 group-title="Religião" tvg-id="TVMaanaim.br" tvg-name="TV Maanaim" tvg-logo="https://i.imgur.com/PZhdHvf.png", TV Maanaim
 #EXTGRP:Religião
 https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8
+
+#EXTINF:-1 group-title="Religião" tvg-id="TVPadreCicero.br" tvg-name="TV Padre Cicero" tvg-logo="https://i.imgur.com/Y7b29VG.png", TV Padre Cicero
+#EXTGRP:Religião
+https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8
 
 #EXTINF:-1 group-title="Religião" tvg-id="TVPaiEterno.br" tvg-name="TV Pai Eterno" tvg-logo="https://i.imgur.com/iuoXchN.png", TV Pai Eterno
 #EXTGRP:Religião
@@ -1178,6 +1166,10 @@ https://video07.logicahost.com.br/rssports04/rssports04/playlist.m3u8
 #EXTINF:-1 group-title="Esportes" tvg-id="Local.rssports5.br" tvg-name="RS SPORTS 5" tvg-logo="https://i.postimg.cc/c4zc1M6Y/rs-sport05.png", RS SPORTS 5
 #EXTGRP:Esportes
 https://video07.logicahost.com.br/rssports05/rssports05/playlist.m3u8
+
+#EXTINF:-1 group-title="Esportes" tvg-id="Xsports.br" tvg-name="Xsports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Xsports_logo.png", Xsports
+#EXTGRP:Esportes
+http://186.219.52.187/zoomoo/index.m3u8
 
 ### Canais Música
 
@@ -1246,10 +1238,6 @@ https://w1.manasat.com/tvmana-1/smil:tvmana-1.smil/chunklist_w461217886_b413000_
 #EXTINF:-1 group-title="Internacional" tvg-id="Local.tvmana2.br" tvg-name="TV Maná 2" tvg-logo="https://i.postimg.cc/VNBgtmS5/tv_mana_2.jpg", TV Maná 2
 #EXTGRP:Internacional
 https://w1.manasat.com/tvmana-2/smil:tvmana-2.smil/playlist.m3u8
-
-#EXTINF:-1 group-title="Internacional" tvg-id="Local.tvmanaargentina.br" tvg-name="TV Maná Argentina" tvg-logo="https://i.postimg.cc/7LyXbfLz/mana_argentina.jpg", TV Maná Argentina
-#EXTGRP:Internacional
-https://w2.manasat.com/tvmana-ar/smil:tvmana-ar.smil/playlist.m3u8
 
 #EXTINF:-1 group-title="Internacional" tvg-id="Local.tvmanabrasil.br" tvg-name="TV Maná Brasil" tvg-logo="https://i.postimg.cc/2yH2B4bJ/tv_mana_brasil.jpg", TV Maná Brasil
 #EXTGRP:Internacional
