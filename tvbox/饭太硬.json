@@ -1,10 +1,10 @@
 {
-  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/29274aabc93ee5a8d371441eeecc9245.jpg;md5;f78e7f35f6e342f27de9e855799248bd",
+  "spider": "https://xiuxiu-pro-new.meitudata.com/posters/f416b8c754c5fd75b8848d0081b4d821.jpg;md5;9d27dfc2e257edd2f1a0f34a115be155",
   "wallpaper": "https://动态壁纸.饭.eu.org/",
   "sites": [
     {
       "key": "点我切源",
-      "name": "片单┃ <Fix所有>",
+      "name": "片单┃ <Fix瓜子>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -619,7 +619,7 @@
       "changeable": 0
     }
   ],
-  "logo": "https://bdcache1-f1.v3mh.com/image/25-12-16/6941612717007.gif",
+  "logo": "https://img.36krcdn.com/hsossms/20261224/v2_610d1f7b3ec74048b552124a8bb41667@000000_img_000",
   "lives": [
     {
       "name": "Supprise",

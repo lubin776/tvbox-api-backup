@@ -1,5 +1,5 @@
 {
-  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;42a813ce9008c0e70a19d209a68e6031",
+  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;05afb7d57a02a8ec628a09f2dfb92c98",
   "wallpaper": "https://xn--11x805d.xn--4kq62z5rby2qupq9ub.xyz/",
   "lives": [
     {
@@ -711,6 +711,12 @@
       "name": "天鹅|软件",
       "type": 3,
       "api": "csp_HBAppTeCAT"
+    },
+    {
+      "key": "xingmeng",
+      "name": "星梦|软件",
+      "type": 3,
+      "api": "csp_HBAppGetCAT"
     },
     {
       "key": "xiqudd",
