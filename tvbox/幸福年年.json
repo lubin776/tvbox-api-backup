@@ -1,7 +1,7 @@
 {
   "spider": "http://150.158.52.248/tgyg/spider.jar",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
-  "logo": "https://s1.aigei.com/src/img/gif/3a/3a4291b819b44459a7daab25e07c4d10.gif?imageMogr2/auto-orient/thumbnail/!282x282r/gravity/Center/crop/282x282/quality/85/%7CimageView2/2/w/282&e=2051020800&token=P7S2Xpzfz11vAkASLTkfHN7Fw-oOZBecqeJaxypL:7yb38J_pZJIDQ7koAP9BfTNkYpY=",
+  "logo": "https://150.158.52.248:8888/down/8GMcKhJ31ZgH.mp4",
   "sites": [
     {
       "key": "豆瓣",

@@ -1,5 +1,5 @@
 {
-  "spider": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261224/pudS/0X0/12241917.png;md5;93329a25dc76e1485e1f97ca740c8ac3",
+  "spider": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261225/Syxb/0X0/12252051.png;md5;0759f67f296775cdf70e0e52fb3dbc2c",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
   "sites": [
@@ -1397,7 +1397,12 @@
     }
   ],
   "lives": [
-    {}
+    {
+      "name": "Kimentanm",
+      "type": 0,
+      "url": "https://gh-proxy.com/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "playerType": 2
+    }
   ],
   "parses": [
     {
