@@ -49,6 +49,8 @@ py_yinhuaone|樱花｜动漫|type: 3|api: https://clun.top/py/yinhuaone.py
 七星短剧|🌟丨七星丨短剧|type: 3|api: https://mpimg.cn/down.php/48e9d346cdf6da376c53136693bec95a.py
 爱听音乐py|♦｜爱听｜音乐|type: 3|api: https://chigua.eu.org/py/爱听音乐.py
 push_agent1|UC盘|type: 3|api: https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py
+短剧搜|短剧搜|type: 3|api: https://meow.668yun.top/c/ngxlqOPlzeGo/短剧搜.py
+Emby|Emby|type: 3|api: https://meow.668yun.top/api/s/l43GNls2iZsvr6em51X5xr66DTRrhdZJ/Emby4K.py
 椰子|椰子|type: 3|api: https://pan.szfx.top/down.php/00d2c2b1f00269354f1ec838663fa8f2.py
 幕启|幕启|type: 3|api: https://pan.szfx.top/down.php/442c4d44236655659687fb98c2f62625.py
 追忆|追忆|type: 3|api: https://pan.szfx.top/down.php/df8416dcdee4dab62d8dd3c3a8e43831.py
@@ -104,11 +106,11 @@ bilibili|B站｜星源|type: 3|api: https://11405.kstore.space/xiaye/js/哔哩�
 bl|♨️小哩｜4K测试|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/bl.py
 红果短剧|🎬红果｜短剧|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/hgdj.py
 爱听音乐|📻爱听｜音乐|type: 3|api: https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/爱听音乐.py
-咕噜1080p.py|咕噜1080|type: 3|api: http://150.158.52.248/tgyg/py/咕噜1080p.py
-九合一版|九合一版.py|type: 3|api: http://150.158.52.248/tgyg/py/九合一版.py
-各种豆采集.py|各种豆采集|type: 3|api: http://150.158.52.248/tgyg/py/各种豆采集.py
-初见影视.py|初见影视.py|type: 3|api: http://150.158.52.248/tgyg/py/初见影视.py
-4k-av|💓‍4k-av|type: 3|api: https://pan.szfx.top/down.php/21da377c5e328d67e943a2acc1947ff3.py
+咕噜1080p.py|咕噜1080|type: 3|api: http://150.158.52.248/tgyglib/咕噜1080p.py
+九合一版|九合一版.py|type: 3|api: http://150.158.52.248/tgyglib/九合一版.py
+各种豆采集.py|各种豆采集|type: 3|api: http://150.158.52.248/tgyglib/各种豆采集.py
+初见影视.py|初见影视.py|type: 3|api: http://150.158.52.248/tgyglib/初见影视.py
+4k-av|💓‍4k-av|type: 3|api: http://150.158.52.248/tgyglib/21da377c5e328d67e943a2acc1947ff3.py
 央库云|🥇央视🔹大全|type: 3|api: https://7337.kstore.vip/xw/py/央库云.py
 央视影视|🥇央视🔹栏目|type: 3|api: https://7337.kstore.vip/xw/py/央视影视.py
 爪子|☀爪子🔹秒播|type: 3|api: https://7337.kstore.vip/xw/py/爪子.py

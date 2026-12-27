@@ -916,7 +916,7 @@
       "key": "咕噜1080p.py",
       "name": "咕噜1080",
       "type": 3,
-      "api": "http://150.158.52.248/tgyg/py/咕噜1080p.py",
+      "api": "http://150.158.52.248/tgyglib/咕噜1080p.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -925,7 +925,7 @@
       "key": "九合一版",
       "name": "九合一版.py",
       "type": 3,
-      "api": "http://150.158.52.248/tgyg/py/九合一版.py",
+      "api": "http://150.158.52.248/tgyglib/九合一版.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -934,7 +934,7 @@
       "key": "各种豆采集.py",
       "name": "各种豆采集",
       "type": 3,
-      "api": "http://150.158.52.248/tgyg/py/各种豆采集.py",
+      "api": "http://150.158.52.248/tgyglib/各种豆采集.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -943,7 +943,7 @@
       "key": "初见影视.py",
       "name": "初见影视.py",
       "type": 3,
-      "api": "http://150.158.52.248/tgyg/py/初见影视.py",
+      "api": "http://150.158.52.248/tgyglib/初见影视.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -952,7 +952,7 @@
       "key": "4k-av",
       "name": "💓‍4k-av",
       "type": 3,
-      "api": "https://pan.szfx.top/down.php/21da377c5e328d67e943a2acc1947ff3.py",
+      "api": "http://150.158.52.248/tgyglib/21da377c5e328d67e943a2acc1947ff3.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -1475,6 +1475,24 @@
       "name": "椰子",
       "type": 3,
       "api": "https://pan.szfx.top/down.php/00d2c2b1f00269354f1ec838663fa8f2.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "短剧搜",
+      "name": "短剧搜",
+      "type": 3,
+      "api": "https://meow.668yun.top/c/ngxlqOPlzeGo/短剧搜.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "Emby",
+      "name": "Emby",
+      "type": 3,
+      "api": "https://meow.668yun.top/api/s/l43GNls2iZsvr6em51X5xr66DTRrhdZJ/Emby4K.py",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
