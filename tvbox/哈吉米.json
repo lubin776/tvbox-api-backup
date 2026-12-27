@@ -90,6 +90,18 @@
       }
     },
     {
+      "key": "短剧搜",
+      "name": "短剧搜",
+      "type": 3,
+      "api": "https://meow.668yun.top/c/ngxlqOPlzeGo/短剧搜.py"
+    },
+    {
+      "key": "Emby",
+      "name": "Emby",
+      "type": 3,
+      "api": "https://meow.668yun.top/api/s/l43GNls2iZsvr6em51X5xr66DTRrhdZJ/Emby4K.py"
+    },
+    {
       "key": "椰子",
       "name": "椰子",
       "type": 3,
@@ -672,15 +684,6 @@
       "quickSearch": 1,
       "searchable": 1,
       "type": 3
-    },
-    {
-      "key": "EmbyJS",
-      "name": "Emby",
-      "type": 3,
-      "api": "https://mpimg.cn/down.php/40d30fe3d9671e0d700f1c272bb20aaa.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0
     },
     {
       "key": "央视PY",
