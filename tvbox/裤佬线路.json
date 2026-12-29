@@ -6,11 +6,6 @@
       "name": "👖裤佬IPTV直播",
       "type": 0,
       "url": "https://iptv.445569.xyz/live.m3u"
-    },
-    {
-      "name": "👖裤佬体育直播",
-      "type": 0,
-      "url": "https://jsnzkpg.de5.net/all.m3u"
     }
   ],
   "sites": [
@@ -41,7 +36,7 @@
       "key": "3",
       "name": "👖体育",
       "type": 1,
-      "api": "https://jsnzkpg.de5.net/t4.json"
+      "api": "https://ty.jsnzkpg.de5.net/t4.json"
     },
     {
       "key": "4",

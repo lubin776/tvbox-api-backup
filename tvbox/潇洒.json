@@ -1,5 +1,5 @@
 {
-  "spider": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261227/nLWB/0X0/12271159.png;md5;ac635ea1564b1ca2d5ab6b65b0c4c3b9",
+  "spider": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261228/fEJ6/0X0/12282000.png;md5;551f688cb0134219eb6bb5a56ee18d5c",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
   "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
   "sites": [
@@ -578,19 +578,25 @@
       "timeout": 60
     },
     {
-      "key": "搬运",
-      "name": "搬运 • 4K",
-      "type": 3,
-      "api": "csp_BanYunDao",
-      "searchable": 1,
-      "quickSearch": 1,
-      "timeout": 60
-    },
-    {
       "key": "港湾",
       "name": "港湾 • 4K",
       "type": 3,
       "api": "csp_DianYingG",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "site": [
+          "https://www.dyg123.net",
+          "https://www.dyg123.cc"
+        ]
+      },
+      "timeout": 60
+    },
+    {
+      "key": "搬运",
+      "name": "搬运 • 4K",
+      "type": 3,
+      "api": "csp_BanYunDao",
       "searchable": 1,
       "quickSearch": 1,
       "timeout": 60
@@ -800,34 +806,52 @@
       }
     },
     {
+      "key": "微微动漫",
+      "name": "微微 • 动漫",
+      "type": 3,
+      "api": "csp_AnimeVivy",
+      "searchable": 1,
+      "quickSearch": 1
+    },
+    {
       "key": "稀饭动漫",
       "name": "稀饭 • 动漫",
       "type": 3,
-      "api": "csp_AnimeXifan"
+      "api": "csp_AnimeXifan",
+      "searchable": 1,
+      "quickSearch": 1
     },
     {
       "key": "巴士动漫",
       "name": "巴士 • 动漫",
       "type": 3,
-      "api": "csp_AnimeBashi"
+      "api": "csp_AnimeBashi",
+      "searchable": 1,
+      "quickSearch": 1
     },
     {
       "key": "吉里动漫",
       "name": "吉里 • 动漫",
       "type": 3,
-      "api": "csp_AnimeGiri"
+      "api": "csp_AnimeGiri",
+      "searchable": 1,
+      "quickSearch": 1
     },
     {
       "key": "花子动漫",
       "name": "花子 • 动漫",
       "type": 3,
-      "api": "csp_AnimeHuazi"
+      "api": "csp_AnimeHuazi",
+      "searchable": 1,
+      "quickSearch": 1
     },
     {
       "key": "漫国动漫",
       "name": "漫国 • 动漫",
       "type": 3,
-      "api": "csp_AnimeGHG"
+      "api": "csp_AnimeGHG",
+      "searchable": 1,
+      "quickSearch": 1
     },
     {
       "key": "荐片",
@@ -858,15 +882,6 @@
       "quickSearch": 1,
       "filterable": 1,
       "ext": "https://xunlei8.me"
-    },
-    {
-      "key": "电影港",
-      "name": "电影港 • 磁力",
-      "type": 3,
-      "api": "csp_DianYingG",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
     },
     {
       "key": "阿里云盘",
