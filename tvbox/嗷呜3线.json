@@ -1,5 +1,5 @@
 {
-  "spider": "https://nos.netease.com/vcloud-statistic/nrtc/e9f0b09b-f21d-4da7-935d-5c23f864a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3",
+  "spider": "https://nos.netease.com/vcloud-statistic/nrtc/20d9be9e-6e7e-4810-b28a-5be787f56862.png;md5;dc6d6433008fb2f09b6ba75751a08591",
   "logo": "https://file.icve.com.cn/file_doc/945/35/EC508FBD046D33EC4832BB76B63B6C94.gif",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
   "sites": [
@@ -375,10 +375,10 @@
       "changeable": 1
     },
     {
-      "name": "🐱┃新帆┃动漫",
-      "key": "DMxifan",
+      "name": "🐱┃次元┃动漫",
+      "key": "DMcyc",
       "type": 3,
-      "api": "csp_DMxifanAmns",
+      "api": "csp_DMcycAmns",
       "searchable": 1,
       "quickSearch": 1,
       "changeable": 1

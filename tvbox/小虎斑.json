@@ -1,5 +1,5 @@
 {
-  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;739e76c20cf71c6cbb25c66199dcd10c",
+  "spider": "https://gitee.com/xhuban/getjar/raw/master/jar/custom_spider_cat.jar;md5;24849458549d50a6b58e5d7f28b20355",
   "wallpaper": "https://xn--11x805d.xn--4kq62z5rby2qupq9ub.xyz/",
   "lives": [
     {
@@ -1077,6 +1077,19 @@
       "api": "csp_HBYingChaoCAT"
     },
     {
+      "key": "kankanji",
+      "name": "看看|网站",
+      "type": 3,
+      "api": "csp_HBKankanJiCAT"
+    },
+    {
+      "key": "fantuan",
+      "name": "饭团|网站",
+      "type": 3,
+      "api": "csp_HBFantuanCAT",
+      "ext": "http://hb.小虎斑.site:25252/{\"psid\":\"e48bba1577cca67549762b27bd1f6528\"}"
+    },
+    {
       "key": "xifan",
       "name": "稀饭|动漫",
       "type": 3,
@@ -1326,6 +1339,12 @@
         "type": "rect",
         "ratio": 0.667
       }
+    },
+    {
+      "key": "banxia",
+      "name": "半夏|短剧",
+      "type": 3,
+      "api": "csp_HBBanXiaCAT"
     },
     {
       "key": "xifanju",

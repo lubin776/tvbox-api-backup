@@ -1,4 +1,4 @@
-TVBox 接口抓取报告  20261228_043028
+TVBox 接口抓取报告  20261229_083417
 ==============================================================
 
 [裤佬线路] okhttp/3.15
@@ -11,10 +11,10 @@ TVBox 接口抓取报告  20261228_043028
   文件: tvbox/幸福年年.json
   成功URL: http://150.158.52.248/tgyg/bbm.json
 
-[宝盒] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[宝盒] okhttp/3.15
+  状态: JSON
+  文件: tvbox/宝盒.json
+  成功URL: http://宝盒接口.top
 
 [无意云] 
   状态: FAILED
@@ -71,10 +71,10 @@ TVBox 接口抓取报告  20261228_043028
   文件: tvbox/肥猫.json
   成功URL: http://肥猫.net
 
-[小虎斑] 
-  状态: FAILED
-  文件: None
-  成功URL: 
+[小虎斑] okhttp/3.15
+  状态: JSON
+  文件: tvbox/小虎斑.json
+  成功URL: http://hb.小虎斑.site:25252/仅供测试
 
 [肥猫2线] 
   状态: FAILED

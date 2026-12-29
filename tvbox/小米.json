@@ -1,5 +1,5 @@
 {
-  "spider": "https://file.ljcdn.com/psd-sinan-file/prod/appeal_evidence/18366CBAF5344644BE41F38794D61B3F/WFfpcP.jar;md5;1b8ee310e5eb6e933e7c73e737aa527b",
+  "spider": "https://nim-nosdn.netease.im/NTE4NDEwOA%3D%3D/bmltYV8yMDg2MzU4NTY2MDJfMTc5ODQ0NTU0MTcyMl85ZDE4MWQyNi1kMzBmLTQ2NzQtODE3MC05NGE4ZmYxOGE0ZjI%3D;md5;72507a910e070bcb3c2fed5048b31549",
   "logo": "https://i.guancha.cn/bbs/2026/10/31/20261031121318i8530aef7.jpg",
   "wallpaper": "https://www.yumus.cn/api/?brand=360&type=0",
   "lives": [
@@ -101,26 +101,6 @@
       "ext": {
         "danmu_api": "https://dm.211.li/nonay"
       }
-    },
-    {
-      "key": "AppV7_Fz",
-      "name": "🐷猪猪┃影视",
-      "type": 3,
-      "api": "csp_AppV7",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/AppV7Fz"
-    },
-    {
-      "key": "AppV7_Zjdr",
-      "name": "📺追剧┃影视",
-      "type": 3,
-      "api": "csp_AppV7",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "https://gh-proxy.org/raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/AppV7Zjdr"
     },
     {
       "key": "AppV7_Dsx",
