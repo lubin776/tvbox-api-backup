@@ -75,6 +75,10 @@ https://awtv.nuvemplay.live/hls/stream.m3u8
 #EXTGRP:Variedades
 https://video01.brascast.com/bdctv/bdctv/playlist.m3u8
 
+#EXTINF:-1 group-title="Variedades" tvg-id="BoasNovas.br" tvg-name="Boas Novas" tvg-logo="https://i.imgur.com/ZqhizdP.png", Boas Novas
+#EXTGRP:Variedades
+https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
+
 #EXTINF:-1 group-title="Variedades" tvg-id="Local.brkstv.br" tvg-name="BRKS TV" tvg-logo="https://i.postimg.cc/qv3Ftr9t/brks-tv.jpg", BRKS TV
 #EXTGRP:Variedades
 https://stmv8.samcast.com.br/alvaro9088/alvaro9088/playlist.m3u8
@@ -399,10 +403,6 @@ https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 #EXTGRP:Variedades
 https://video04.logicahost.com.br/tvaracati/tvaracati/chunklist_w1923731983.m3u8
 
-#EXTINF:-1 group-title="Variedades" tvg-id="TVArapuan.br" tvg-name="TV Arapuan" tvg-logo="https://i.imgur.com/3395A2h.png", TV Arapuan
-#EXTGRP:Variedades
-https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
-
 #EXTINF:-1 group-title="Variedades" tvg-id="Local.tvastral.br" tvg-name="TV Astral" tvg-logo="https://i.postimg.cc/6q74Y2BB/astral-tv.jpg", TV Astral
 #EXTGRP:Variedades
 https://isaocorp.cloudecast.com/astraltv/index.m3u8
@@ -410,10 +410,6 @@ https://isaocorp.cloudecast.com/astraltv/index.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-id="TVBrasil.br" tvg-name="TV Brasil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png", TV Brasil
 #EXTGRP:Variedades
 http://186.219.52.187/tv_brasil/index.m3u8
-
-#EXTINF:-1 group-title="Variedades" tvg-id="523339" tvg-name="TV Brasil" tvg-logo="https://i.postimg.cc/4xJ2YCrb/tv-brasil.png", TV Brasil
-#EXTGRP:Variedades
-https://tvbrasil-stream.ebc.com.br/index.m3u8
 
 #EXTINF:-1 group-title="Variedades" tvg-id="Local.tvbrasilangola.br" tvg-name="TV Brasil Angola" tvg-logo="https://i.postimg.cc/BvSXPFDQ/tvbraasil-angola.jpg", TV Brasil Angola
 #EXTGRP:Variedades
@@ -470,10 +466,6 @@ https://video11.logicahost.com.br/comunidadefm/comunidadefm/playlist.m3u8
 #EXTINF:-1 group-title="Variedades" tvg-id="TVComunitaria.br" tvg-name="TV Comunitaria" tvg-logo="https://i.imgur.com/uxefHY3.png", TV Comunitaria
 #EXTGRP:Variedades
 https://5b7f3c45ab7c2.streamlock.net/8008/smil:8008.smil/playlist.m3u8?DVR=
-
-#EXTINF:-1 group-title="Variedades" tvg-id="Local.tvconecta.br" tvg-name="TV Conecta" tvg-logo="https://i.postimg.cc/bYWc1jjz/tv-conecta.png", TV Conecta
-#EXTGRP:Variedades
-https://srv1954587.hstgr.cloud:8888/video01/index.m3u8
 
 #EXTINF:-1 group-title="Variedades" tvg-id="TVCultura.br" tvg-name="TV Cultura" tvg-logo="https://i.ibb.co/nm0jXMM/cultura-3x.png", TV Cultura
 #EXTGRP:Variedades
@@ -829,13 +821,13 @@ https://cdn.live.br1.jmvstream.com/w/LVW-9359/LVW9359_XSyReL0QVf/playlist.m3u8
 #EXTGRP:Notícias
 http://170.83.16.50/BAND_NEWS/index.m3u8
 
+#EXTINF:-1 group-title="Notícias" tvg-id="BMCNews.br" tvg-name="BM&C News" tvg-logo="https://i.imgur.com/pOUY2Uz.png", BM&C News
+#EXTGRP:Notícias
+https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
+
 #EXTINF:-1 group-title="Notícias" tvg-id="Canal38.br" tvg-name="Canal 38" tvg-logo="https://i.imgur.com/co7TCWC.png", Canal 38
 #EXTGRP:Notícias
 https://cdn.jmvstream.com/w/LVW-8503/LVW8503_d0V5oduFlK/playlist.m3u8
-
-#EXTINF:-1 group-title="Notícias" tvg-id="Local.canalgov.br" tvg-name="Canal Gov" tvg-logo="https://televisao.tv/images/canal-gov.webp", Canal Gov
-#EXTGRP:Notícias
-https://canalgov-stream.ebc.com.br/index.m3u8
 
 #EXTINF:-1 group-title="Notícias" tvg-id="CanalMetropolitanodeNoticias.br" tvg-name="Canal Metropolitano de Noticias" tvg-logo="https://i.imgur.com/G0x4xqa.png", Canal Metropolitano de Noticias
 #EXTGRP:Notícias
@@ -1059,10 +1051,6 @@ https://radiosnet.site/hls/redeimpactogospeltv/redeimpactogospeltv.m3u8
 #EXTGRP:Religião
 http://186.219.52.187/seculo21/index.m3u8
 
-#EXTINF:-1 group-title="Religião" tvg-id="Local.redesupertv.br" tvg-name="Rede Super TV" tvg-logo="https://i.postimg.cc/KzBqPDvc/rede-supertv.jpg", Rede Super TV
-#EXTGRP:Religião
-https://tv02.zas.media:1936/redesuper/redesuper/chunklist_w232136848.m3u8
-
 #EXTINF:-1 group-title="Religião" tvg-id="RedeVida.br" tvg-name="Rede Vida" tvg-logo="https://i.imgur.com/mP1qfp2.png", Rede Vida
 #EXTGRP:Religião
 http://46.151.196.223:14244
@@ -1116,10 +1104,6 @@ https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Educação" tvg-id="AgroCanal.br" tvg-name="AgroCanal" tvg-logo="https://i.imgur.com/5XyopHf.png", AgroCanal
 #EXTGRP:Educação
 http://186.219.52.187/agro_canal/index.m3u8
-
-#EXTINF:-1 group-title="Educação" tvg-id="CanalEducacao.br" tvg-name="Canal Educacao" tvg-logo="https://i.imgur.com/OOB7nrS.png", Canal Educacao
-#EXTGRP:Educação
-https://canaleducacao-stream.ebc.com.br/index.m3u8
 
 #EXTINF:-1 group-title="Educação" tvg-id="CanalFutura.br" tvg-name="Canal Futura" tvg-logo="https://i.imgur.com/LgynEBC.png", Canal Futura
 #EXTGRP:Educação
@@ -1282,10 +1266,6 @@ https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8
 
 ### Canais Legislativo
-
-#EXTINF:-1 group-title="Legislativo" tvg-id="Local.feed.public_catalog%3ACanalGov.br%3ASD.br" tvg-name="Canal Gov" tvg-logo="https://i.imgur.com/rHPY0Yv.png", Canal Gov
-#EXTGRP:Legislativo
-https://canalgov-stream.ebc.com.br/index.m3u8
 
 #EXTINF:-1 group-title="Legislativo" tvg-id="TVCamara.br" tvg-name="TV Camara" tvg-logo="https://i.imgur.com/Sdou1Ab.png", TV Camara
 #EXTGRP:Legislativo
