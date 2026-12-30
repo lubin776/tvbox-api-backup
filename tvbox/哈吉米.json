@@ -253,12 +253,6 @@
       "api": "https://fastlink.cokey.xyz/f/p6rZcj/%E5%B1%B1%E6%9C%89%E6%9C%A8%E5%85%AE.py"
     },
     {
-      "key": "腾爱优b站",
-      "name": "腾爱优b站",
-      "type": 3,
-      "api": "https://pan.vron.cn/down.php/35c7a3aab09403c05ff7e008367baa85.js"
-    },
-    {
       "key": "橘汁",
       "name": "橘汁",
       "type": 3,
@@ -379,7 +373,7 @@
       "type": 3,
       "api": "csp_YoukuAES",
       "jar": "https://meow.668yun.top/api/s/mKxYh5zYBTF2bnG2DS1PImHQAVKPL8UU/奇异影视.jar",
-      "ext": "https://17264.kstore.space/6333762c95037d16=%2FVb0VNutvqeyBuOAHsL7TWoaj8S0VtRUgCDzMnvV9OwIutH0yV1yJZGSWGsjyJgylvMf3B2L1S1FWnnUZqz6BH9sjKct2g0jt36woVEU1GJkiQgRys1%2F3JRyw4N86RfBi5oy2EkC8bxkU86ghw8pdB14F5%2BItNnaSqhwrYcNt9KIQhVl6mbgv8J0gB%2BS98eqq0uqiYyyXmrwMzmUSFcKkh%2BKDXqyTXUo%2F71nDjh2ueOwEojll7RipxpYCXVDu0HYD5zTVvoIbCgQZhpxX40zt0GTSBrtM5bfPx5hgqnGVbAor3nlvm83mA%3D%3D; P_sck=DA2oVLjfvTMxPdaiTP7avdXm3eec0d91Kl0fLEKk4CqHve6d9ty33n9H4ofUb5csR0Ysi%2FfIrPYAJzZLzvA2BltiEtkte8jYdh6LSGTCQ0A6oBNFAOnbWfx7vdPtrillMCJ9zw9tfEF69PbFXogDJA%3D%3D; _m_h5_tk=bbe87c59af6bfa9277212027af2d4a86_1797443438551; _m_h5_tk_enc=d1efc586dcdfee155182942593804d3c; csrfToken=SX1GRycc3vYbus8DcVPWSTaC; isg=BDIyaUoDjW_XE7FkMy0_Gw-9iHoUwzZdLBYDC_wLX-XQj9CJ5FMgbTb9eS0z5K71; tfstk=gq9jh1XCyCMlyKmxWrorOxyXysW2C0kECls9xhe4XtBYWPKdzo7V0Ey9NFLlgZLV0Ua98F8Nuno0mQYev-JqiOy1nOXt82kELoxcIOLrP2nRo3KlX0SY_CN4bOXt8479q07CIEm6qUbv20sNfPEvWsQ8eM_RDGQ9WaCRvMyABOLtV_IGbGQO6RCR2G7RWOB9W3n5jaIABOD920sMtoDPqP_ecYmkih7TgNKAPRe9Fv1fRnFaBRp5cs1pDaO2gLsfGw5GXlN2CHt93TOQWAsk9UfJhNk7yNOOvFvlZln5UTRvYMszuJ7ILaV_sZeOVwoSV5VMwz5Ky1Bjrh1Aqg8IV0NwisIlVwoSV5VGMgjoN0i7_If..; cna=Nw2cI7bMUTIBASQKQr6gR2ZT; __ysuid=1796546359870HTO; P_gck=NA%7CbHF%2BfMSfsU3tFQ3A98912A%3D%3D%7CNA%7C1797441982944; P_pck_rm=VioSGMZc2cf57519ca9e4bZBmDbl7UOu2WQjxHKg%2Fd5KapDv4JGHGJc0v6DmPyq41oDbbX68lOPSrd7cJmmVrCM%2Fc9jFvP0bf4TXYsbCgFwX8D%2Bqvy1yGVekvZokw5odeIrmMf6%2FPMk2Oic1%2FPXojyL1Z%2FqivX4ZqWId6w%3D%3D%5FV2; x5sec=7b22617365727665722d686579693b32223a226531343666323039663135343235306532313139386566623730356339366332434d475469396b47455054397555736f67415177356f4b653267633d222c22733b32223a2265616164386161643337643363383331227d; _TDID_CK=1797441994620"
+      "ext": "https://17264.kstore.space/6333762c95037d16=%2FVb0VNutvqeyBuOAHsL7TWoaj8S0VtRUgCDzMnvV9OwIutH0yV1yJZGSWGsjyJgylvMf3B2L1S1FWnnUZqz6BH9sjKct2g0jt36woVEU1GJkiQgRys1%2F3JRyw4N86RfBi5oy2EkC8bxkU86ghw8pdB14F5%2BItNnaSqhwrYcNt9KIQhVl6mbgv8J0gB%2BS98eqq0uqiYyyXmrwMzmUSFcKkh%2BKDXqyTXUo%2F71nDjh2ueOwEojll7RipxpYCXVDu0HYD5zTVvoIbCgQZhpxX40zt0GTSBrtM5bfPx5hgqnGVbAor3nlvm83mA%3D%3D; P_sck=4CFmqWpyoW6u%2F8qMTn0Iu9uz0nzUG8LZfuMhkURamS8AN5sYJ%2BSRxSlbxSEtvw7x9gRxF7DFEMgx%2Bb7uIVlNrTGXF8yFzu7CqV%2FdxevhtQBYScywOhNNNOMafecZLovWGkO8DNlPCBR2FwLYrVviXAjh5%2BgsjFZic2OFQcZr15sLks5aBg1snQfNgGNvRxPE; _m_h5_tk=af083df12ffc32076189f34c5210979e_1798608589336; _m_h5_tk_enc=9bf7f7a93338d928251a4fac1eabfa7c; csrfToken=SX1GRycc3vYbus8DcVPWSTaC; isg=BCoqgaYPNdFATbmc-wW3ozcVcJLMm671SSF0S7Tj130I58ihnCuWBX4FcRV7DCaN; tfstk=gzkjhGwQyf9ok3-vWZ-yO3Cr0uwVG3JeCGZtxcBVX-eAWNnLziz40qWtNV3ugr3404_t8Vuaum-cmb0Evtk2iRW_nR298eJeLim0IRCfVIhao0nuX3rA_f1VbR298U5PBSvQIqXTR4zx23ZabPCxWSBJela8XsetWzF8vkWYBR39VzE4XsBYM5FRek48WRetW0K7jzEYBR3t23ZMt6pzqNaEcL2IsbwhKkoYPOBthpNbRDfNQOk7cSZmDziZbYZbGyPgXG1qCDit38GCWdZo94V-hPJ5yPGTvVDuZGK7U8lxYkszu9zBLzf1srBTVy-WV1fiwaPpy5eXrcNYquuBV31ZiSEuVy-WV1fgMuqkN3t5_jf..; x5sec=7b22617365727665722d686579693b32223a223563326165303864646562373330333363663962663537613138626164356230434c796830746b47454e447630657a372f2f2f2f2f774577356f4b653267633d222c22733b32223a2231646235626331353962376439643461227d; P_gck=NA%7CGFBXvkHVg3UPcNg%2BbuX7rQ%3D%3D%7CNA%7C1798607080341; P_pck_rm=%2FM%2ByGRale722e3a471b607ZBtp79WJ3qb2QLg%2FY1sQ4AR6Iy4Vex4PwfXqv50jiXtzxvRiqcXFR1maKcdLcoTKV9MVRaQgTHgFF8FeYN%2B1%2B1Q9EDlxCAQkRUszLA1qQIAEEucwQmApQaAG6meN%2FweOovC9GntPvEBATRcAI%2FBn8t3gJoJUvZE8pBBqBtO3cIgaEjz9wHYNAsKHnX%5FV2; P_ck_ctl=A85768F0A408D6D3848387610AE96782; cna=Nw2cI7bMUTIBASQKQr6gR2ZT; __ysuid=1796546359870HTO; _TDID_CK=1798607081707; mtop_partitioned_detect=1; __aysid=1798603908947Svi"
     },
     {
       "key": "qiyi_aes",
@@ -399,49 +393,49 @@
       "key": "藤1藤",
       "name": "天神别腾讯",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
       "ext": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/藤藤.png"
     },
     {
       "key": "茫1茫",
       "name": "天神别芒果",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
       "ext": "https://gh-proxy.com/raw.githubusercontent.com/IY-CPU/IY/main/lib/茫茫.png"
     },
     {
       "key": "腾讯备",
       "name": "🦐腾讯",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
       "ext": "https://fastlink.cokey.xyz/f/1MOEc5/%E8%85%BE%E8%85%BE.js"
     },
     {
       "key": "芒果备",
       "name": "🦐芒果",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
       "ext": "https://fastlink.cokey.xyz/f/pm88tj/%E8%8A%92%E6%9E%9C.js"
     },
     {
       "key": "哔哩",
       "name": "🦐哔哩",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
       "ext": "https://fastlink.cokey.xyz/f/BbmbUe/%E5%93%94%E5%93%A9.js"
     },
     {
       "key": "爱奇幕",
       "name": "🦐奇异",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
       "ext": "https://fastlink.cokey.xyz/f/MAmbcW/%E5%A5%87%E5%BC%82.js"
     },
     {
       "key": "优幕",
       "name": "🦐优酷",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
       "ext": "https://fastlink.cokey.xyz/f/9Y0jHb/%E4%BC%98%E9%85%B7.js"
     },
     {
@@ -455,7 +449,7 @@
       "key": "路漫漫",
       "name": "路漫漫",
       "type": 3,
-      "api": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
+      "api": "https://gh-proxy.org/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/drpy2.min.js",
       "ext": "https://gh-proxy.com/https://raw.githubusercontent.com/IY-CPU/IY/main/lib/路漫漫.png"
     },
     {
