@@ -57,7 +57,6 @@ cms_jinying|金鹰┃资源|type: 1|api: https://jyzyapi.com/provide/vod/
 cms_tianya|天涯┃影视|type: 1|api: https://tyyszyapi.com/api.php/provide/vod
 cms_diyi|第一┃资源|type: 1|api: https://caiji.diyizy.net/api.php/provide/vod/
 cms_bfzy2|暴风┃镜像|type: 1|api: https://bfzy2.tv/api.php/provide/vod/
-cms_qlys|麒麟┃影音|type: 1|api: https://www.qlys.cc/api.php/provide/vod/
 itv_02|虎牙┃资源|type: 1|api: https://huyazy.net/api.php/provide/vod/
 itv_03|U酷┃资源|type: 1|api: https://api.ukuapi88.com/api.php/provide/vod/from/ukm3u8/
 itv_04|量子┃二号|type: 1|api: https://lzizy8.com/api.php/provide/vod/
@@ -66,7 +65,6 @@ itv_06|极速┃二号|type: 1|api: http://www.jisuziyuan.com/api.php/provide/vo
 itv_07|厂长┃二号|type: 1|api: https://api.changzhang.tv/api.php/provide/vod/
 itv_08|天堂┃弹幕|type: 1|api: http://dyttzy5.tv/api.php/provide/vod/
 itv_09|DD┃资源|type: 1|api: https://dd.jzcbed.xyz/api.php/provide/vod/
-itv_10|HG┃资源|type: 1|api: https://hong.hgyx.vip/api.php/provide/vod/
 itv_11|天天┃影视|type: 1|api: http://www.zitv.cc/api.php/provide/vod/
 itv_13|闪电┃二号|type: 1|api: https://shandianzy.com/api.php/provide/vod/
 天涯采集|影视 | 天涯|type: 1|api: http://tyyszy.com/api.php/provide/vod
@@ -93,6 +91,8 @@ csp_xml_ikun|❤ikun资源|type: 1|api: https://ikunzyapi.com/api.php/provide/vo
 CNTV低分辨|CNTV低分辨|type: 1|api: https://zhangqun1818.serv00.net/cctv.php
 3|👖体育|type: 1|api: https://ty.jsnzkpg.de5.net/t4.json
 柚子资源|🍊柚子资源|type: 0|api: https://api.yzzy-api.com/inc/api.php
+cms_qlys|麒麟┃影音|type: 1|api: https://www.qlys.cc/api.php/provide/vod/
+itv_10|HG┃资源|type: 1|api: https://hong.hgyx.vip/api.php/provide/vod/
 豆瓣|豆瓣 | 采集|type: 1|api: https://caiji.dbzy5.com/api.php/provide/vod/
 光速资源|🌼光速┃资源🌼|type: 1|api: https://api.guangsuapi.com/api.php/provide/vod/
 cms_subo|速播┃资源|type: 1|api: https://subocj.com/api.php/provide/vod/
