@@ -1,7 +1,13 @@
 {
-  "spider": "https://mpimg.cn/down.php/ea7a1ae7d5b3a88329515f918385276a.jar",
+  "spider": "https://fastlink.cokey.xyz/f/EbMYCX/%E6%9F%92%E8%B1%AA.jar",
   "logo": "https://fanqienovel.com/page/7621843563495558206",
   "lives": [
+    {
+      "name": "没4K",
+      "type": 0,
+      "url": "https://mpimg.cn/text.php?hash=7265d70b6834cefbddb61bcc2d9c99db",
+      "timeout": 10
+    },
     {
       "name": "经典电视剧",
       "type": 0,
@@ -35,13 +41,11 @@
   ],
   "sites": [
     {
-      "key": "douban",
+      "key": "豆瓣",
       "name": "有缘再会",
       "type": 3,
-      "api": "https://meow.668yun.top/api/s/MMpQwoycF4anEkz5K1ZfMO0mqIDjObj5/豆瓣.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
+      "api": "csp_Douban",
+      "searchable": 0
     },
     {
       "key": "配置中心",
@@ -84,7 +88,7 @@
       "key": "push_agent1",
       "name": "UC盘",
       "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/wwbBcj/%E7%BD%91%E7%9B%98%E6%90%9C%E7%B4%A2.py",
+      "api": "https://meow.668yun.top/api/s/qL9DBFJVAetJWLVTRCl5oLYzuInsydmL/网盘搜索.py",
       "ext": {
         "mode": "https://17264.kstore.space/uc,quark,fj,lz,yd"
       }
@@ -150,6 +154,12 @@
       "api": "https://mpimg.cn/down.php/a9b8ced9c81a230f4239c7c6f4e4d3d3.py"
     },
     {
+      "name": "咖咖",
+      "key": "咖咖",
+      "type": 3,
+      "api": "https://mpimg.cn/down.php/bdad251789db31cc334bc0e3ae8346cb.py"
+    },
+    {
       "key": "小鹿",
       "name": "小鹿",
       "type": 3,
@@ -180,12 +190,6 @@
       "api": "https://pan.szfx.top/down.php/0c3d47e0fc18c4f792605869b341f64a.py"
     },
     {
-      "name": "咖咖",
-      "key": "咖咖",
-      "type": 3,
-      "api": "https://mpimg.cn/down.php/bdad251789db31cc334bc0e3ae8346cb.py"
-    },
-    {
       "key": "河豚",
       "name": "河豚",
       "type": 3,
@@ -195,7 +199,7 @@
       "key": "秒看",
       "name": "秒看|APP",
       "type": 3,
-      "api": "https://mpimg.cn/down.php/9db866f912f7531dc53b9588a699b176.py"
+      "api": "https://mpimg.cn/down.php/f3a48cb6ac60402fd593c5acb5eb983a.py"
     },
     {
       "key": "红果",
@@ -217,7 +221,7 @@
       "api": "https://mpimg.cn/down.php/5399ed2751f684161a0add82258995db.py"
     },
     {
-      "key": "SZ",
+      "key": "mino",
       "name": "山楂影视",
       "type": 3,
       "api": "https://mpimg.cn/down.php/e02034214f0705bfe1e5f4d936f0925f.py"
@@ -253,6 +257,12 @@
       "api": "https://fastlink.cokey.xyz/f/p6rZcj/%E5%B1%B1%E6%9C%89%E6%9C%A8%E5%85%AE.py"
     },
     {
+      "key": "应该可以",
+      "name": "应该可以",
+      "type": 3,
+      "api": "https://fastlink.cokey.xyz/f/AAvgsm/4K%E5%BD%B1%E8%A7%86.py"
+    },
+    {
       "key": "橘汁",
       "name": "橘汁",
       "type": 3,
@@ -262,7 +272,7 @@
       "key": "高清点播",
       "name": "高清点播",
       "type": 3,
-      "api": "https://pan.vron.cn/down.php/323eba3848f29250c407a014113c784a.py"
+      "api": "https://pan.vron.cn/down.php/01be0102614c93a45a01c96c30c4b954.py"
     },
     {
       "key": "剧下饭",
@@ -284,6 +294,16 @@
       "api": "https://mpimg.cn/down.php/ae21421b9e2ae3f513f4518db5ca030c.py"
     },
     {
+      "key": "极影",
+      "name": "极影",
+      "type": 3,
+      "api": "https://fastlink.cokey.xyz/f/5lO2Fd/%E6%9E%81%E5%BD%B1.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "http://cmsyun2.qijiyun.vip/api.php/app/"
+    },
+    {
       "key": "动漫",
       "name": "动漫",
       "type": 3,
@@ -291,6 +311,12 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "还行",
+      "name": "还行",
+      "type": 3,
+      "api": "https://pan.vron.cn/down.php/58019eaac174bc33efa304e43e2898fb.py"
     },
     {
       "key": "云播",
@@ -302,7 +328,6 @@
       "key": "歪比巴卜",
       "name": "巴卜",
       "type": 3,
-      "playerType": 2,
       "api": "https://mpimg.cn/down.php/6f7f933b02ae7a30553c474642e92347.py"
     },
     {
@@ -312,26 +337,10 @@
       "api": "https://mpimg.cn/down.php/f1b7cc309191d9e5e9269e612daea161.py"
     },
     {
-      "key": "4kvm",
-      "name": "4kvm",
-      "type": 3,
-      "api": "https://mpimg.cn/down.php/dfed1a691e37acdc31b5505f2a6bb1b3.js"
-    },
-    {
       "key": "一个影视",
       "name": "一个影视",
       "type": 3,
       "api": "https://pan.szfx.top/down.php/a248e40581382b39bd1429fe3edfc19a.js"
-    },
-    {
-      "key": "极影",
-      "name": "极影",
-      "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/5lO2Fd/%E6%9E%81%E5%BD%B1.js",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": "http://cmsyun2.qijiyun.vip/api.php/app/"
     },
     {
       "key": "Acfun",
@@ -446,6 +455,16 @@
       "changeable": 1
     },
     {
+      "key": "jieyingshi",
+      "name": "界影",
+      "type": 3,
+      "api": "https://fastlink.cokey.xyz/f/5rMnUd/jieyingshi.py",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "路漫漫",
       "name": "路漫漫",
       "type": 3,
@@ -473,16 +492,6 @@
       "ext": "https://www.yingm.cc/dm/js/%E5%8E%BB%E7%9C%8B%E5%90%A7.js"
     },
     {
-      "key": "jieyingshi",
-      "name": "界影",
-      "type": 3,
-      "api": "https://fastlink.cokey.xyz/f/5rMnUd/jieyingshi.py",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "文才影视",
       "name": "🌾文才快看",
       "type": 3,
@@ -502,7 +511,7 @@
       "api": "https://fastlink.cokey.xyz/f/AGJeHm/%E9%87%91%E7%89%8C%E5%BD%B1%E9%99%A2.js"
     },
     {
-      "key": "哔幕",
+      "key": "哔了幕",
       "name": "哔哩｜X",
       "type": 3,
       "api": "http://nn.4688888.xyz/js/drpy2.min.js",
@@ -620,17 +629,6 @@
       "api": "https://fastlink.cokey.xyz/f/nL1Acm/%E9%AC%BC%E7%89%87%E4%B9%8B%E5%AE%B6.py"
     },
     {
-      "key": "甜圈短剧",
-      "name": "甜圈短剧",
-      "type": 3,
-      "api": "https://pan.vron.cn/down.php/e9c44ed748739aeb4abfdb3408631302.py",
-      "searchable": 1,
-      "changeable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "playerType": 2
-    },
-    {
       "key": "短剧｜聚合",
       "name": "聚合剧➋",
       "api": "http://nn.4688888.xyz/py/短剧聚合.py",
@@ -687,7 +685,7 @@
     },
     {
       "key": "央视PY",
-      "name": "丨央视丨",
+      "name": "央视",
       "type": 3,
       "api": "https://mpimg.cn/down.php/a01436462aacba707ad6b678fe42cfa1.py",
       "searchable": 1,
@@ -767,7 +765,7 @@
     },
     {
       "key": "耐看",
-      "name": "👀耐看┃",
+      "name": "👀耐看",
       "type": 3,
       "api": "https://mpimg.cn/down.php/64822fa89d2b95024b3d621b379dc166.py"
     },
@@ -994,7 +992,7 @@
       "key": "qw",
       "name": "七味",
       "type": 3,
-      "api": "https://pan.vron.cn/down.php/64c724e1188ce33d5e8f04eccbcd455e.py",
+      "api": "https://pan.szfx.top/down.php/15672e3ed72e94d6e25ba507bd54aebc.py",
       "category": "综合",
       "searchable": 1
     },
@@ -1642,9 +1640,9 @@
       "url": "https://17264.kstore.space/Parallel"
     },
     {
-      "name": "超特解析",
+      "name": "花钱的",
       "type": 1,
-      "url": "http://zxy-th1.jsszks.dpdns.org:8090/?url="
+      "url": "http://121.40.174.45:666/Smdy/Baomihua?token=x8XJW25n&url="
     },
     {
       "name": "AB",
@@ -1657,9 +1655,29 @@
       "url": "https://jx.xmflv.com/?url="
     },
     {
+      "name": "测试1",
+      "type": 0,
+      "url": "http://www.ckplayer.vip/jiexi/?url="
+    },
+    {
       "name": "广告",
       "type": 0,
       "url": "https://yparse.ik9.cc/index.php?url="
+    },
+    {
+      "name": "超特解析-01",
+      "type": 1,
+      "url": "http://gsd-jx.810211.dpdns.org/home/api?type=ys&uid=2733323&key=lbalobOE9F6B7I0DfE&url="
+    },
+    {
+      "name": "超特解析",
+      "type": 1,
+      "url": "http://zxy-th1.jsszks.dpdns.org:8090/?url="
+    },
+    {
+      "name": "解合",
+      "type": 1,
+      "url": "https://api.jxapi.cc/api/?key=e0df4139f1e7f09375e864cc4937570e&url="
     },
     {
       "name": "有广告",

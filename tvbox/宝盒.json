@@ -33,7 +33,22 @@
       "key": "pan-cfg",
       "name": "⚙️网盘影视",
       "type": 3,
-      "api": "https://mzrjk.top/tvbox-js/spider.js?v=20261231b",
+      "api": "https://mzrjk.top/tvbox-js/spider.js?v=20270101b",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "changeable": 0,
+      "style": {
+        "type": "rect",
+        "ratio": 0.75
+      },
+      "ext": "http:///{\"api\":\"https:/mzrjk.top/tvbox-js\"}"
+    },
+    {
+      "key": "pan-oss",
+      "name": "网盘扫码2",
+      "type": 3,
+      "api": "https://tvbox-bind-vid.oss-cn-hangzhou.aliyuncs.com/js/spider.js?v=20270101b",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0,
