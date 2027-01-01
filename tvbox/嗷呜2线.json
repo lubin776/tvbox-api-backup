@@ -1,10 +1,10 @@
 {
-  "spider": "https://nos.netease.com/vcloud-statistic/nrtc/20d9be9e-6e7e-4810-b28a-5be787f56862.png;md5;dc6d6433008fb2f09b6ba75751a08591",
+  "spider": "https://nos.netease.com/vcloud-statistic/nrtc/10cb3c2a-a527-48fd-8d88-7710800f29c6.png;md5;88c8030abe7a46650902622c5538d09d",
   "logo": "https://file.icve.com.cn/file_doc/945/35/EC508FBD046D33EC4832BB76B63B6C94.gif",
   "wallpaper": "http://127.0.0.1:9978/proxy?do=AowuWapper&mode=2",
   "sites": [
     {
-      "name": "🔥┃豆瓣┃主线：http://嗷呜cc/tv",
+      "name": "🔥┃豆瓣┃推荐",
       "key": "Douban",
       "type": 3,
       "api": "csp_DoubanAmns",
